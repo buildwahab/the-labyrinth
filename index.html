@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>THE LABYRINTH — Beyond the Walls 4.1</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="survey.css"><link rel="stylesheet" href="inventory.css"></head>
+<body>
+<div id="stage"></div>
+<div id="shade"></div>
+<main id="menu">
+ <section id="home">
+  <div id="brand"><img src="mark.svg" alt=""><i></i>THE<i></i></div>
+  <h1>LABYRINTH</h1>
+  <div id="setup">
+   <div class="row"><label id="modeLabel">Mode</label><div class="cycle"><button id="prev" aria-label="Previous mode">‹</button><strong id="mode" aria-live="polite">Story Survival</strong><button id="next" aria-label="Next mode">›</button></div></div>
+   <input type="checkbox" id="daily" hidden><div id="modeTrack" aria-hidden="true"></div>
+   <p id="description"></p>
+   <button class="primary" id="start" disabled>Start game <span>⟶</span></button>
+  </div>
+  <div class="bar"><button data-view="guide">Field guide</button><b></b><button data-view="options">Settings</button></div>
+ </section>
+ <section id="options" hidden><h2>Settings</h2>
+  <div class="row"><label for="quality">Graphics</label><select id="quality"><option>Low</option><option>Medium</option><option>High</option><option>Ultra</option></select></div>
+  <div class="row"><label for="scale">Resolution</label><select id="scale"><option value="0.5">50%</option><option value="0.75">75%</option><option value="1">100%</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="1920">1920 × 1080</option><option value="2560">2560 × 1440</option><option value="3840">3840 × 2160</option></select></div>
+  <div class="row"><label for="limit">Frame rate</label><select id="limit"><option value="0">Uncapped</option><option>30</option><option>60</option><option>90</option><option>120</option></select></div>
+  <div class="row"><label for="volume">Volume</label><input type="range" min="0" max="100" id="volume"></div>
+  <div class="row"><label for="mouse">Look speed</label><input type="range" min="1" max="100" id="mouse"></div>
+  <input id="distance" type="hidden" value="3.75">
+  <div class="row"><label for="show">Show HUD</label><input type="checkbox" id="show"></div>
+  <div class="row"><label for="guidance">Route guidance</label><input type="checkbox" id="guidance"></div>
+  <div class="row"><label for="hints">Contextual hints</label><input type="checkbox" id="hints"></div>
+  <div class="row"><label for="motion">Reduce camera motion</label><input type="checkbox" id="motion"></div>
+  <div class="row"><label for="full">Fullscreen</label><button id="full">Toggle</button></div>
+  <p id="device"></p>
+  <button class="primary back">Back <span>⟵</span></button>
+ </section>
+ <section id="guide" hidden><h2>Field guide</h2>
+  <p>Enter the maze. Restore three signals. Find the exit. Survive.</p>
+  <p>Walk near supplies to collect them. Watch the amber wall lights. At sunset the gates begin to close. Break a Sentinel’s line of sight and take cover in a blue refuge.</p>
+  <div id="keys"></div>
+  <button class="primary back">Back <span>⟵</span></button>
+ </section>
+ <section id="pause" hidden><h2>Paused</h2>
+  <button class="primary" id="resume">Resume <span>⟶</span></button>
+  <button id="journalOpen">Field journal</button><button data-view="guide">Field guide</button><button data-view="options">Settings</button>
+  <button id="reset">Restart run</button><button class="quit">Main menu</button>
+ </section>
+ <section id="journal" hidden aria-labelledby="journalTitle">
+  <header><img src="mark.svg" alt=""><h2 id="journalTitle">Field journal</h2><button id="journalClose">Resume <span aria-hidden="true">×</span></button></header>
+  <div id="journalTabs" aria-label="Journal pages" role="group">
+   <button data-page="mission">Mission</button><button data-page="clues">Clues</button>
+   <button data-page="survival">Survival</button><button data-page="controls">Controls</button>
+  </div>
+  <article id="journalPage" tabindex="0"></article>
+  <footer><small id="journalFoot"></small><button id="hint">Request hint</button></footer>
+ </section>
+ <section id="end" hidden aria-labelledby="outcome">
+  <div id="reportHead"><img src="mark.svg" alt=""><small id="reportMode"></small></div>
+  <h2 id="outcome"></h2>
+  <p id="reportNote"></p>
+  <dl id="results"></dl>
+  <div id="reportLine"><span id="score"></span><button id="copyResult" aria-live="polite">Copy result</button></div>
+  <input id="scoreText" readonly aria-label="Select score to copy" hidden>
+  <div id="resultActions"><button class="primary" id="retry">Restart <span>⟶</span></button><button id="newRun">New seed</button><button class="quit">Main menu</button></div>
+ </section>
+</main>
+<div id="corner"><span id="seed"></span><button id="shuffle" aria-label="New random seed" title="New random seed">⟳</button></div>
+<div id="hud" hidden>
+ <div id="mission" aria-live="polite">
+  <div id="chapter"></div><div id="task"></div>
+ </div>
+ <div id="context" role="status"></div><div id="journalKey">Q &nbsp; Pack &nbsp; · &nbsp; M &nbsp; Map</div>
+ <div id="damage"></div><div id="timer"></div><div id="period"></div><div id="reticle"></div>
+ <div id="info"><div id="vitals"></div><div id="stamina"><i></i></div><div id="items"></div></div>
+ <div id="subtitles" role="status" aria-atomic="true" hidden></div>
+ <div id="prompt"></div><div id="notice" role="status"></div><div id="threat" role="alert"></div><div id="compass" aria-hidden="true" hidden><div></div><i hidden></i></div><div id="bearing"></div>
+ <div id="atlas" hidden role="region" aria-label="Field survey">
+  <canvas width="1440" height="1440" aria-label="Maze layout, north up. Tap a sector, drag to pan, pinch or scroll to zoom."></canvas>
+  <aside>
+   <header><span>Field survey</span><button id="fold" aria-label="Close survey" title="Close map">×</button></header>
+   <div id="surveyClock"></div>
+   <div class="chartPosition"><div id="district"></div><div id="chartCoords"></div><div id="surveyCount"></div></div>
+   <div class="chartRule"><b></b></div>
+   <div id="sectorTitle">Select sector</div>
+   <button id="routeToggle" aria-pressed="true" title="Show the route through surveyed ground"><span>Route</span><b>On</b></button>
+   <div id="surveyDirection" role="status" aria-atomic="true"></div>
+   <div id="sectorList" role="group" aria-label="Select sector"></div>
+   <div id="mapKeys">
+    <button id="overview" title="All sectors (0)">All sectors</button>
+    <button id="zoomOut" aria-label="Zoom out">−</button>
+    <button id="centre" aria-label="Locate player" title="Follow player (Home)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg></button>
+    <button id="zoomIn" aria-label="Zoom in">+</button>
+   </div>
+   <div id="legend">
+    <div><i class="track"></i>Trail</div><div><i class="motor"></i>Moving wall</div>
+    <div><i class="signal"></i>Signal</div><div><i class="refuge"></i>Refuge</div>
+    <div><i class="cache"></i>Supply</div><div><i class="outlet"></i>Exit</div>
+   </div>
+   <div id="surveyHelp">Drag to pan · Scroll or pinch to zoom<br>Dashed routes stop at unexplored ground.</div>
+  </aside></div>
+</div>
+<div id="filmMatte" hidden>
+ <div id="filmTitle"><small></small><strong></strong></div>
+ <div id="shutter"></div>
+ <button id="skipFilm">Skip <span> E</span> ›</button>
+</div>
+<div id="load" role="status"><img src="mark.svg" alt=""><div id="status">Initialising</div><div><i id="progress"></i></div></div>
+<div id="rotate" role="status">
+ <svg viewBox="0 0 96 88" aria-hidden="true"><g transform="rotate(-30 48 44)"><rect x="19" y="28" width="58" height="32" rx="5"/><path d="M70 41v6"/></g><path d="M22 24A34 34 0 0 1 70 14m-1-10 2 11-11 1M74 64A34 34 0 0 1 26 74m1 10-2-11 11-1"/></svg>
+ <strong>Rotate your phone</strong>
+ <span>Turn your device sideways to play.</span>
+</div>
+<button id="screenToggle" data-pad="Fullscreen" aria-label="Fullscreen" aria-pressed="false">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg><span>Fullscreen</span>
+</button>
+<div id="orientation" role="status" hidden></div>
+<script src="boot.js"></script></body></html>

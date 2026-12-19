@@ -1,0 +1,1505 @@
+{
+  "baseline": "3843438",
+  "extended": [
+    {
+      "mode": "story",
+      "seed": "DELTA",
+      "timings": [
+        58.7,
+        175.4,
+        357.8
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 519.8,
+      "meters": 2581,
+      "lowest": 34,
+      "injuries": 5,
+      "damage": 110,
+      "kits": 2,
+      "hunters": 3,
+      "pursuit": 248.3,
+      "pursuits": 15,
+      "contacts": 12,
+      "facing": 10,
+      "los": 245,
+      "stats": {
+        "damage": 110,
+        "kits": 2,
+        "cells": 0,
+        "stones": 4,
+        "strikes": 7,
+        "repels": 7,
+        "flares": 1,
+        "lured": 1,
+        "encounters": 22,
+        "chase": 248.28333333342306,
+        "usedLight": 36.03333333333257
+      },
+      "remaining": {
+        "health": 70,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "rank": "B",
+      "score": 562,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        22,
+        45.4,
+        174.2,
+        279.9,
+        354.7,
+        356.8
+      ],
+      "loot": [
+        [
+          "relay",
+          58.7
+        ],
+        [
+          "stone",
+          459.2
+        ]
+      ],
+      "guideSteps": 28934,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4854,
+        "found": 4826,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1822.6,
+        "estimated": 2734.8,
+        "walked": 2509.6,
+        "stale": 12
+      },
+      "setupMs": 598,
+      "tickUs": 134
+    },
+    {
+      "mode": "quick",
+      "seed": "DELTA",
+      "timings": [
+        19.2,
+        77.4,
+        108.3
+      ],
+      "puzzles": [],
+      "seconds": 242.3,
+      "meters": 1269,
+      "lowest": 100,
+      "injuries": 0,
+      "damage": 0,
+      "kits": 0,
+      "hunters": 3,
+      "pursuit": 119.4,
+      "pursuits": 9,
+      "contacts": 7,
+      "facing": 6,
+      "los": 121.1,
+      "stats": {
+        "damage": 0,
+        "kits": 0,
+        "cells": 0,
+        "stones": 3,
+        "strikes": 7,
+        "repels": 7,
+        "flares": 0,
+        "lured": 0,
+        "encounters": 11,
+        "chase": 119.41666666666117,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 100,
+        "meds": 1,
+        "durability": 0,
+        "flares": 1,
+        "stones": 0,
+        "cells": 1
+      },
+      "rank": "A",
+      "score": 887,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [],
+      "loot": [],
+      "guideSteps": 14119,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 2378,
+        "found": 2359,
+        "occluded": 0,
+        "legs": 5,
+        "coverage": 99.2,
+        "direct": 914.6,
+        "estimated": 1369.7,
+        "walked": 1242.9,
+        "stale": 19
+      },
+      "setupMs": 458,
+      "tickUs": 126
+    },
+    {
+      "mode": "daily",
+      "seed": "2026-08-20",
+      "timings": [
+        58.2,
+        147.8,
+        311.3
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 478.8,
+      "meters": 2342,
+      "lowest": 34,
+      "injuries": 6,
+      "damage": 132,
+      "kits": 3,
+      "hunters": 4,
+      "pursuit": 215.3,
+      "pursuits": 12,
+      "contacts": 11,
+      "facing": 9,
+      "los": 186.3,
+      "stats": {
+        "damage": 132,
+        "kits": 3,
+        "cells": 0,
+        "stones": 4,
+        "strikes": 7,
+        "repels": 7,
+        "flares": 1,
+        "lured": 2,
+        "encounters": 25,
+        "chase": 215.30000000006348,
+        "usedLight": 21.70000000000005
+      },
+      "remaining": {
+        "health": 88,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "rank": "C",
+      "score": 490,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        21.2,
+        45.3,
+        146.8,
+        244.6,
+        309.2,
+        310.5
+      ],
+      "loot": [
+        [
+          "relay",
+          58.2
+        ],
+        [
+          "stone",
+          412.7
+        ],
+        [
+          "med",
+          430.7
+        ]
+      ],
+      "guideSteps": 26458,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4443,
+        "found": 4415,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1831.3,
+        "estimated": 2346.6,
+        "walked": 2271.5,
+        "stale": 6
+      },
+      "setupMs": 394,
+      "tickUs": 136
+    },
+    {
+      "mode": "nightmare",
+      "seed": "DELTA",
+      "timings": [
+        58.1,
+        170.6,
+        369.8
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 530.5,
+      "meters": 2652,
+      "lowest": 36,
+      "injuries": 8,
+      "damage": 192,
+      "kits": 4,
+      "hunters": 4,
+      "pursuit": 382.2,
+      "pursuits": 10,
+      "contacts": 13,
+      "facing": 11,
+      "los": 246.5,
+      "stats": {
+        "damage": 192,
+        "kits": 4,
+        "cells": 0,
+        "stones": 2,
+        "strikes": 5,
+        "repels": 5,
+        "flares": 1,
+        "lured": 2,
+        "encounters": 25,
+        "chase": 382.19999999998106,
+        "usedLight": 44.74999999999874
+      },
+      "remaining": {
+        "health": 68,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "rank": "C",
+      "score": 434,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        20.9,
+        45.4,
+        169.5,
+        327.5,
+        367.7,
+        369
+      ],
+      "loot": [
+        [
+          "relay",
+          58.1
+        ],
+        [
+          "relay",
+          170.6
+        ],
+        [
+          "relay",
+          369.8
+        ]
+      ],
+      "guideSteps": 29440,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4938,
+        "found": 4911,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.5,
+        "direct": 1880.9,
+        "estimated": 2747.5,
+        "walked": 2581.7,
+        "stale": 2
+      },
+      "setupMs": 423,
+      "tickUs": 131
+    },
+    {
+      "mode": "endless",
+      "seed": "DELTA",
+      "timings": [],
+      "puzzles": [],
+      "seconds": 331.2,
+      "meters": 5,
+      "lowest": 0,
+      "injuries": 5,
+      "damage": 140,
+      "kits": 1,
+      "hunters": 6,
+      "pursuit": 25.4,
+      "pursuits": 1,
+      "contacts": 1,
+      "facing": 1,
+      "los": 26.3,
+      "stats": {
+        "damage": 140,
+        "kits": 1,
+        "cells": 0,
+        "stones": 0,
+        "strikes": 0,
+        "repels": 0,
+        "flares": 0,
+        "lured": 0,
+        "encounters": 1,
+        "chase": 25.416666666666504,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 0,
+        "meds": 0,
+        "durability": 3,
+        "flares": 1,
+        "stones": 3,
+        "cells": 0
+      },
+      "rank": "D",
+      "score": 0,
+      "stages": [
+        0
+      ],
+      "checkpoints": [],
+      "loot": [],
+      "guideSteps": 0,
+      "skips": [
+        "death"
+      ],
+      "result": "Taken",
+      "navigation": {
+        "samples": 0,
+        "found": 0,
+        "occluded": 0,
+        "legs": 0,
+        "coverage": null,
+        "direct": 0,
+        "estimated": 0,
+        "walked": 0,
+        "stale": 0
+      },
+      "setupMs": 372,
+      "tickUs": 94
+    },
+    {
+      "mode": "exploration",
+      "seed": "DELTA",
+      "timings": [
+        15.3,
+        127.8,
+        251.4
+      ],
+      "puzzles": [],
+      "seconds": 434.9,
+      "meters": 2280,
+      "lowest": 100,
+      "injuries": 0,
+      "damage": 0,
+      "kits": 0,
+      "hunters": 0,
+      "pursuit": 0,
+      "pursuits": 0,
+      "contacts": 0,
+      "facing": 0,
+      "los": 0,
+      "stats": {
+        "damage": 0,
+        "kits": 0,
+        "cells": 0,
+        "stones": 0,
+        "strikes": 0,
+        "repels": 0,
+        "flares": 0,
+        "lured": 0,
+        "encounters": 0,
+        "chase": 0,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 100,
+        "meds": 2,
+        "durability": 3,
+        "flares": 1,
+        "stones": 5,
+        "cells": 1
+      },
+      "rank": "—",
+      "score": 2210,
+      "stages": [
+        0
+      ],
+      "checkpoints": [],
+      "loot": [],
+      "guideSteps": 19151,
+      "skips": [],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 3199,
+        "found": 3193,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 99.8,
+        "direct": 1142.7,
+        "estimated": 1838.9,
+        "walked": 1725.8,
+        "stale": 0
+      },
+      "setupMs": 404,
+      "tickUs": 78
+    },
+    {
+      "mode": "story",
+      "seed": "BOREAL",
+      "timings": [
+        58.7,
+        148,
+        298.2
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 460.8,
+      "meters": 2278,
+      "lowest": 34,
+      "injuries": 8,
+      "damage": 176,
+      "kits": 3,
+      "hunters": 4,
+      "pursuit": 274.2,
+      "pursuits": 10,
+      "contacts": 10,
+      "facing": 9,
+      "los": 239.9,
+      "stats": {
+        "damage": 176,
+        "kits": 3,
+        "cells": 0,
+        "stones": 5,
+        "strikes": 7,
+        "repels": 6,
+        "flares": 1,
+        "lured": 1,
+        "encounters": 25,
+        "chase": 274.2000000000793,
+        "usedLight": 22.500000000000004
+      },
+      "remaining": {
+        "health": 44,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "rank": "C",
+      "score": 394,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        22,
+        45.4,
+        146.9,
+        227.1,
+        296.1,
+        297.4
+      ],
+      "loot": [
+        [
+          "relay",
+          58.7
+        ],
+        [
+          "relay",
+          298.2
+        ],
+        [
+          "stone",
+          399.2
+        ]
+      ],
+      "guideSteps": 25386,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4263,
+        "found": 4236,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1822.8,
+        "estimated": 2319.8,
+        "walked": 2207,
+        "stale": 3
+      },
+      "setupMs": 380,
+      "tickUs": 125
+    },
+    {
+      "mode": "quick",
+      "seed": "CEDAR",
+      "timings": [
+        19.2,
+        40.9,
+        83.1
+      ],
+      "puzzles": [],
+      "seconds": 392.1,
+      "meters": 2115,
+      "lowest": 40,
+      "injuries": 4,
+      "damage": 80,
+      "kits": 1,
+      "hunters": 3,
+      "pursuit": 163.8,
+      "pursuits": 15,
+      "contacts": 10,
+      "facing": 10,
+      "los": 176.5,
+      "stats": {
+        "damage": 80,
+        "kits": 1,
+        "cells": 0,
+        "stones": 3,
+        "strikes": 6,
+        "repels": 6,
+        "flares": 1,
+        "lured": 2,
+        "encounters": 15,
+        "chase": 163.81666666668917,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 60,
+        "meds": 1,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "rank": "B",
+      "score": 583,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [],
+      "loot": [
+        [
+          "nest",
+          315.6
+        ]
+      ],
+      "guideSteps": 23125,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 3876,
+        "found": 3856,
+        "occluded": 0,
+        "legs": 5,
+        "coverage": 99.5,
+        "direct": 915.3,
+        "estimated": 1253.7,
+        "walked": 2088.2,
+        "stale": 2
+      },
+      "setupMs": 345,
+      "tickUs": 109
+    },
+    {
+      "mode": "daily",
+      "seed": "2026-08-21",
+      "timings": [
+        58.6,
+        143.9,
+        312.2
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 477.9,
+      "meters": 2358,
+      "lowest": 34,
+      "injuries": 5,
+      "damage": 110,
+      "kits": 2,
+      "hunters": 4,
+      "pursuit": 201.8,
+      "pursuits": 13,
+      "contacts": 10,
+      "facing": 9,
+      "los": 172.5,
+      "stats": {
+        "damage": 110,
+        "kits": 2,
+        "cells": 0,
+        "stones": 6,
+        "strikes": 7,
+        "repels": 7,
+        "flares": 1,
+        "lured": 2,
+        "encounters": 21,
+        "chase": 201.8333333333861,
+        "usedLight": 22.949999999999978
+      },
+      "remaining": {
+        "health": 70,
+        "meds": 1,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "rank": "B",
+      "score": 568,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        21.2,
+        45.3,
+        142.9,
+        220.1,
+        309.6,
+        311.4
+      ],
+      "loot": [
+        [
+          "relay",
+          58.6
+        ],
+        [
+          "stone",
+          264.1
+        ],
+        [
+          "relay",
+          312.2
+        ],
+        [
+          "stone",
+          414.8
+        ]
+      ],
+      "guideSteps": 26411,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4432,
+        "found": 4405,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1822.3,
+        "estimated": 2390.9,
+        "walked": 2288.1,
+        "stale": 0
+      },
+      "setupMs": 397,
+      "tickUs": 115
+    },
+    {
+      "mode": "nightmare",
+      "seed": "ORBIT",
+      "timings": [
+        57.3,
+        135,
+        328.3
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 495.2,
+      "meters": 2468,
+      "lowest": 4,
+      "injuries": 9,
+      "damage": 216,
+      "kits": 3,
+      "hunters": 4,
+      "pursuit": 323.5,
+      "pursuits": 9,
+      "contacts": 8,
+      "facing": 8,
+      "los": 243.2,
+      "stats": {
+        "damage": 216,
+        "kits": 3,
+        "cells": 0,
+        "stones": 2,
+        "strikes": 5,
+        "repels": 4,
+        "flares": 1,
+        "lured": 3,
+        "encounters": 28,
+        "chase": 323.50000000003445,
+        "usedLight": 44.549999999998754
+      },
+      "remaining": {
+        "health": 4,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "rank": "C",
+      "score": 430,
+      "stages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        20.9,
+        45.4,
+        133.9,
+        286.1,
+        325.8,
+        327.5
+      ],
+      "loot": [
+        [
+          "relay",
+          57.3
+        ],
+        [
+          "relay",
+          328.3
+        ]
+      ],
+      "guideSteps": 27430,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4603,
+        "found": 4577,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1881.1,
+        "estimated": 2510.7,
+        "walked": 2397.2,
+        "stale": 3
+      },
+      "setupMs": 293,
+      "tickUs": 137
+    }
+  ],
+  "overnight": [
+    {
+      "mode": "story",
+      "seed": "DELTA",
+      "timings": [
+        58.7,
+        1433.7,
+        1616
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform",
+        "Capacitor",
+        "Inlet valve",
+        "Drain valve"
+      ],
+      "seconds": 1777.5,
+      "meters": 2666,
+      "lowest": 40,
+      "injuries": 6,
+      "damage": 150,
+      "kits": 3,
+      "hunters": 8,
+      "pursuit": 279.2,
+      "pursuits": 12,
+      "contacts": 9,
+      "facing": 8,
+      "los": 266,
+      "stats": {
+        "damage": 150,
+        "kits": 3,
+        "cells": 0,
+        "stones": 4,
+        "strikes": 7,
+        "repels": 7,
+        "flares": 1,
+        "lured": 1,
+        "encounters": 19,
+        "chase": 279.1500000000748,
+        "usedLight": 35.23333333333262
+      },
+      "remaining": {
+        "health": 70,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "rank": "C",
+      "score": 359,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        5,
+        6,
+        7
+      ],
+      "checkpoints": [
+        22,
+        45.4,
+        1432.2,
+        1539.5,
+        1613.1,
+        1615.2
+      ],
+      "loot": [
+        [
+          "relay",
+          58.7
+        ],
+        [
+          "relay",
+          1433.7
+        ],
+        [
+          "stone",
+          1718.2
+        ]
+      ],
+      "guideSteps": 27052,
+      "skips": [
+        "intro",
+        "escape"
+      ],
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4539,
+        "found": 4511,
+        "occluded": 0,
+        "legs": 9,
+        "coverage": 99.4,
+        "direct": 1765.4,
+        "estimated": 2549.4,
+        "walked": 2352.1,
+        "stale": 4
+      },
+      "setupMs": 775,
+      "tickUs": 93
+    }
+  ],
+  "exposed": [
+    {
+      "mode": "story",
+      "seed": "DELTA",
+      "timings": [
+        92.2
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform"
+      ],
+      "seconds": 151.7,
+      "meters": 646,
+      "lowest": 0,
+      "injuries": 5,
+      "damage": 100,
+      "kits": 0,
+      "hunters": 3,
+      "pursuit": 107.5,
+      "pursuits": 3,
+      "contacts": 3,
+      "facing": 3,
+      "los": 99.6,
+      "stats": {
+        "damage": 100,
+        "kits": 0,
+        "cells": 0,
+        "stones": 0,
+        "strikes": 0,
+        "repels": 0,
+        "flares": 0,
+        "lured": 0,
+        "encounters": 6,
+        "chase": 107.48333333332852,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 0,
+        "meds": 1,
+        "durability": 3,
+        "flares": 1,
+        "stones": 3,
+        "cells": 1
+      },
+      "rank": "D",
+      "score": 0,
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "checkpoints": [
+        54.9,
+        79.3
+      ],
+      "loot": [],
+      "guideSteps": 5297,
+      "skips": [
+        "intro",
+        "death"
+      ],
+      "result": "Taken",
+      "navigation": {
+        "samples": 885,
+        "found": 885,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 100,
+        "direct": 155.4,
+        "estimated": 187.6,
+        "walked": 161.7,
+        "stale": 0
+      },
+      "setupMs": 590,
+      "tickUs": 214
+    },
+    {
+      "mode": "nightmare",
+      "seed": "DELTA",
+      "timings": [
+        92.1
+      ],
+      "puzzles": [
+        "Rotor crossing",
+        "Compression crossing",
+        "Fuse platform"
+      ],
+      "seconds": 121.8,
+      "meters": 466,
+      "lowest": 0,
+      "injuries": 5,
+      "damage": 100,
+      "kits": 0,
+      "hunters": 3,
+      "pursuit": 108.8,
+      "pursuits": 1,
+      "contacts": 3,
+      "facing": 2,
+      "los": 86.1,
+      "stats": {
+        "damage": 100,
+        "kits": 0,
+        "cells": 0,
+        "stones": 0,
+        "strikes": 0,
+        "repels": 0,
+        "flares": 0,
+        "lured": 0,
+        "encounters": 7,
+        "chase": 108.79999999999511,
+        "usedLight": 0
+      },
+      "remaining": {
+        "health": 0,
+        "meds": 1,
+        "durability": 2,
+        "flares": 1,
+        "stones": 2,
+        "cells": 1
+      },
+      "rank": "D",
+      "score": 0,
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "checkpoints": [
+        54.9,
+        79.3
+      ],
+      "loot": [],
+      "guideSteps": 3496,
+      "skips": [
+        "intro",
+        "death"
+      ],
+      "result": "Taken",
+      "navigation": {
+        "samples": 584,
+        "found": 584,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 100,
+        "direct": 155.5,
+        "estimated": 187.6,
+        "walked": 161.2,
+        "stale": 0
+      },
+      "setupMs": 486,
+      "tickUs": 207
+    }
+  ],
+  "browser": {
+    "hits": [
+      [
+        114.35,
+        100,
+        78
+      ],
+      [
+        175,
+        78,
+        56
+      ],
+      [
+        376.8666666666667,
+        56,
+        34
+      ],
+      [
+        434.8666666666667,
+        74,
+        52
+      ],
+      [
+        481.95,
+        92,
+        70
+      ]
+    ],
+    "elapsed": 519.8166666666666,
+    "completed": [
+      "rotate",
+      "compress",
+      "climb",
+      "machine",
+      "flood"
+    ],
+    "signals": 3,
+    "escaped": true,
+    "health": 70,
+    "stats": {
+      "damage": 110,
+      "kits": 2,
+      "cells": 0,
+      "stones": 4,
+      "strikes": 7,
+      "repels": 7,
+      "flares": 1,
+      "lured": 1,
+      "encounters": 22,
+      "chase": 248.28333333342306,
+      "usedLight": 36.03333333333257
+    },
+    "end": "end",
+    "nightHits": [
+      [
+        1027.45,
+        100,
+        78,
+        0
+      ],
+      [
+        1033.25,
+        78,
+        56,
+        0
+      ]
+    ],
+    "cues": {
+      "run": 1003,
+      "terminal": 6,
+      "warning": 89,
+      "supply": 4,
+      "release": 29,
+      "joint": 120,
+      "step": 454,
+      "brake": 14,
+      "heart": 37,
+      "alert": 29,
+      "distantStep": 38,
+      "stone": 4,
+      "swing": 7,
+      "snarl": 14,
+      "parry": 3,
+      "servo": 17,
+      "seal": 7,
+      "torch": 4,
+      "flare": 1,
+      "fizz": 1,
+      "talon": 28,
+      "injury": 7,
+      "breath": 12,
+      "climb": 1,
+      "land": 1,
+      "clang": 4,
+      "battery": 1,
+      "gate": 3,
+      "heal": 2,
+      "win": 1,
+      "sunset": 1,
+      "finalCall": 3,
+      "night": 1,
+      "distantLock": 2,
+      "growl": 1,
+      "farCry": 4
+    }
+  },
+  "checks": [
+    "Corridor checks passed",
+    "Rotation checks passed",
+    "Warnings, compression interlock and rigid cluster checks passed",
+    "2275200 actuator contact samples passed",
+    "All 90 served production files matched the source.",
+    "Live requestAnimationFrame, menu, keyboard travel, survey and pause/resume passed",
+    "Pixel 7 passed",
+    "iPhone 13 passed",
+    "{ materials: 123, textures: 41, sectors: 8, health: 100 }"
+  ],
+  "benchmarks": [
+    {
+      "test": "gl-2-1920",
+      "setup": [
+        2,
+        1920,
+        1080,
+        "WebGL",
+        null,
+        null
+      ],
+      "frames": 1323,
+      "ms": 10013.399999999907,
+      "fps": 132.12295523997966,
+      "mean": 7.568707482993127,
+      "p95": 7.100000000093132,
+      "max": 396.8000000002794,
+      "health": 100,
+      "samples": [
+        {
+          "ram": 1262,
+          "vram": 918,
+          "load": 99
+        },
+        {
+          "ram": 1267,
+          "vram": 918,
+          "load": 97
+        },
+        {
+          "ram": 1263,
+          "vram": 910,
+          "load": 96
+        },
+        {
+          "ram": 1273,
+          "vram": 898,
+          "load": 92
+        },
+        {
+          "ram": 1286,
+          "vram": 898,
+          "load": 96
+        }
+      ],
+      "faults": []
+    },
+    {
+      "test": "gpu-2-1920",
+      "setup": [
+        2,
+        1920,
+        1080,
+        "WebGPU",
+        "nvidia",
+        "ampere"
+      ],
+      "frames": 666,
+      "ms": 10034.600000000093,
+      "fps": 66.37035855938392,
+      "mean": 15.066966966967106,
+      "p95": 17.899999999906868,
+      "max": 345.89999999990687,
+      "health": 100,
+      "samples": [
+        {
+          "ram": 1831,
+          "vram": 1264,
+          "load": 19
+        },
+        {
+          "ram": 1842,
+          "vram": 1268,
+          "load": 71
+        },
+        {
+          "ram": 1856,
+          "vram": 1268,
+          "load": 84
+        },
+        {
+          "ram": 1868,
+          "vram": 1281,
+          "load": 67
+        },
+        {
+          "ram": 1837,
+          "vram": 1281,
+          "load": 67
+        }
+      ],
+      "faults": []
+    },
+    {
+      "test": "mobile-4-1280",
+      "setup": [
+        0,
+        998,
+        562,
+        "WebGL",
+        null,
+        null
+      ],
+      "frames": 1329,
+      "ms": 10005.700000000186,
+      "fps": 132.8242901546094,
+      "mean": 7.528743416102473,
+      "p95": 7.099999999627471,
+      "max": 391.89999999990687,
+      "health": 100,
+      "samples": [
+        {
+          "ram": 1253,
+          "vram": 750,
+          "load": 30
+        },
+        {
+          "ram": 1225,
+          "vram": 750,
+          "load": 32
+        },
+        {
+          "ram": 1240,
+          "vram": 742,
+          "load": 32
+        },
+        {
+          "ram": 1245,
+          "vram": 740,
+          "load": 40
+        },
+        {
+          "ram": 1260,
+          "vram": 740,
+          "load": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "test": "gl-3-3840",
+      "setup": [
+        3,
+        3840,
+        2160,
+        "WebGL",
+        null,
+        null
+      ],
+      "frames": 323,
+      "ms": 10113.19999999972,
+      "fps": 31.938456670490936,
+      "mean": 31.310216718265387,
+      "p95": 31.40000000037253,
+      "max": 430.1999999997206,
+      "health": 100,
+      "samples": [
+        {
+          "ram": 1383,
+          "vram": 1627,
+          "load": 100
+        },
+        {
+          "ram": 1379,
+          "vram": 1627,
+          "load": 100
+        },
+        {
+          "ram": 1379,
+          "vram": 1548,
+          "load": 100
+        },
+        {
+          "ram": 1381,
+          "vram": 1548,
+          "load": 100
+        },
+        {
+          "ram": 1389,
+          "vram": 1580,
+          "load": 100
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "media": [
+    {
+      "name": "60",
+      "width": 3840,
+      "height": 2160,
+      "rate": "60/1",
+      "frames": 3600,
+      "seconds": 60,
+      "container": 60,
+      "audioSeconds": 60,
+      "channels": 2,
+      "hz": 44100,
+      "bytes": 1092634551,
+      "bitrate": 145358352,
+      "peak": 22657,
+      "channelDifference": 2001.1929244142102,
+      "rmsDb": -18.99517279728802
+    },
+    {
+      "name": "30",
+      "width": 3840,
+      "height": 2160,
+      "rate": "60/1",
+      "frames": 1800,
+      "seconds": 30,
+      "container": 30,
+      "audioSeconds": 30,
+      "channels": 2,
+      "hz": 44100,
+      "bytes": 548339705,
+      "bitrate": 145902230,
+      "peak": 19659,
+      "channelDifference": 1984.581447467876,
+      "rmsDb": -18.900636016060833
+    },
+    {
+      "name": "Gameplay",
+      "width": 1920,
+      "height": 1080,
+      "rate": "60/1",
+      "frames": 1440,
+      "seconds": 24,
+      "container": 24,
+      "audioSeconds": 24,
+      "channels": 2,
+      "hz": 44100,
+      "bytes": 129715053,
+      "bitrate": 42900617,
+      "peak": 17866,
+      "channelDifference": 1741.919959372638,
+      "rmsDb": -20.449624607274238
+    }
+  ]
+}

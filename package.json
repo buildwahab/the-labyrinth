@@ -1,0 +1,24 @@
+{
+  "name": "labyrinth",
+  "version": "4.1.0",
+  "private": true,
+  "description": "THE LABYRINTH \u2014 a seeded first-person survival game",
+  "type": "module",
+  "scripts": {
+    "start": "python launch.py",
+    "build": "node build.mjs",
+    "test": "node tests/maze.mjs && node tests/cycle.mjs && node tests/architecture.mjs && node tests/nature.mjs && node tests/hands.mjs && node tests/visual-effects.mjs && node tests/avatar.mjs && node tests/view.mjs && node tests/lod.mjs && node tests/pack.mjs && node tests/survival.mjs && node tests/endurance.mjs && node tests/mission.mjs && node tests/encounters.mjs && node tests/commitment.mjs && node tests/sectors.mjs && node tests/film.mjs && node tests/correction.mjs && node tests/guidance.mjs && node tests/withdrawal.mjs && node tests/adventure.mjs",
+    "test:stress": "node tests/maze.mjs --stress",
+    "test:audio": "node tests/audio.mjs && node tests/night-audio.mjs",
+    "test:drives": "node tests/drives.mjs",
+    "test:campaign": "node tests/adventure.mjs --extended",
+    "test:overnight": "node tests/adventure.mjs story --overnight",
+    "test:exposed": "node tests/adventure.mjs story nightmare --negative --unassisted"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

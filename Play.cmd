@@ -1,0 +1,11 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+if exist ".venv\local\tools\python.exe" (
+  ".venv\local\tools\python.exe" -X utf8 launch.py
+) else if exist ".venv\Scripts\python.exe" (
+  ".venv\Scripts\python.exe" -X utf8 launch.py
+) else (
+  python -X utf8 launch.py
+)
+if errorlevel 1 pause

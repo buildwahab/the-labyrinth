@@ -1,0 +1,4057 @@
+{
+  "checkpoint": "e9474a2",
+  "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1091) [",
+  "benchmarkTapeSHA256": "d5aa0d2bcc5da4af95e501d6eac11d846ad448e7cf9864c37d6cefb22087b6c0",
+  "benchmarks": {
+    "before": [
+      {
+        "test": "gl-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGL",
+          null,
+          null
+        ],
+        "low1": 7.0229,
+        "low01": 1.67,
+        "over50": 8,
+        "spikes": [
+          {
+            "second": 4.6,
+            "ms": 443,
+            "prevCPU": 442,
+            "calls": 281,
+            "programs": 246
+          },
+          {
+            "second": 5.05,
+            "ms": 36.7,
+            "prevCPU": 4.3,
+            "calls": 275,
+            "programs": 246
+          },
+          {
+            "second": 7.5333,
+            "ms": 218.8,
+            "prevCPU": 217.5,
+            "calls": 211,
+            "programs": 249
+          },
+          {
+            "second": 7.75,
+            "ms": 62.5,
+            "prevCPU": 61.5,
+            "calls": 213,
+            "programs": 249
+          },
+          {
+            "second": 11.9833,
+            "ms": 406.7,
+            "prevCPU": 404.3,
+            "calls": 197,
+            "programs": 252
+          },
+          {
+            "second": 14.35,
+            "ms": 48.1,
+            "prevCPU": 7,
+            "calls": 203,
+            "programs": 252
+          },
+          {
+            "second": 14.9667,
+            "ms": 370.8,
+            "prevCPU": 367.5,
+            "calls": 206,
+            "programs": 255
+          },
+          {
+            "second": 18.8,
+            "ms": 251.6,
+            "prevCPU": 250.4,
+            "calls": 258,
+            "programs": 264
+          },
+          {
+            "second": 19.05,
+            "ms": 946.7,
+            "prevCPU": 943.4,
+            "calls": 374,
+            "programs": 282
+          },
+          {
+            "second": 22.2833,
+            "ms": 268.1,
+            "prevCPU": 266.5,
+            "calls": 307,
+            "programs": 285
+          }
+        ],
+        "profile": {
+          "maze.path": {
+            "count": 14,
+            "total": 50.9,
+            "peak": 45.3
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 34.9,
+            "peak": 0.2
+          },
+          "maze.clear": {
+            "count": 10532,
+            "total": 68.0,
+            "peak": 1
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 85.7,
+            "peak": 0.3
+          },
+          "maze.nearby": {
+            "count": 7799,
+            "total": 78.8,
+            "peak": 0.4
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 130.6,
+            "peak": 49.2
+          },
+          "paint": {
+            "count": 2287,
+            "total": 14637.3,
+            "peak": 939.5
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 499.1,
+            "peak": 49.3
+          },
+          "render": {
+            "count": 2287,
+            "total": 11679.5,
+            "peak": 937.8
+          }
+        },
+        "heapDrops": [
+          [
+            5.4167,
+            22.8742,
+            6.9
+          ],
+          [
+            5.9667,
+            22.9697,
+            6.9
+          ],
+          [
+            6.6333,
+            23.4049,
+            6.6
+          ],
+          [
+            7.4,
+            23.4356,
+            6.9
+          ],
+          [
+            7.75,
+            2.6642,
+            62.5
+          ],
+          [
+            8.45,
+            23.0942,
+            7
+          ],
+          [
+            9.4333,
+            23.6945,
+            7
+          ],
+          [
+            10.5333,
+            26.5836,
+            7.4
+          ],
+          [
+            11.7833,
+            28.3036,
+            8.9
+          ],
+          [
+            13.25,
+            30.5076,
+            9.8
+          ],
+          [
+            14.1333,
+            24.4009,
+            8.4
+          ],
+          [
+            15.6,
+            30.3813,
+            8.1
+          ],
+          [
+            15.65,
+            4.0387,
+            9.8
+          ],
+          [
+            16.4333,
+            23.6602,
+            7
+          ],
+          [
+            17.4667,
+            30.1869,
+            7.5
+          ],
+          [
+            18.2833,
+            23.7394,
+            7
+          ],
+          [
+            20.1,
+            27.1494,
+            7.7
+          ],
+          [
+            20.9,
+            28.5532,
+            10
+          ],
+          [
+            21.7,
+            23.8375,
+            6.9
+          ],
+          [
+            22.65,
+            24.2658,
+            9.2
+          ],
+          [
+            23.4167,
+            26.8919,
+            7.9
+          ],
+          [
+            24.3,
+            24.0507,
+            8.1
+          ]
+        ],
+        "shadowUpdates": 2287,
+        "prewarm": 240,
+        "shaderWork": [
+          [
+            "compileShader",
+            62,
+            0
+          ],
+          [
+            "compileShader",
+            62.3,
+            0
+          ],
+          [
+            "linkProgram",
+            62.3,
+            0
+          ],
+          [
+            "compileShader",
+            272,
+            0
+          ],
+          [
+            "compileShader",
+            272.2,
+            0
+          ],
+          [
+            "linkProgram",
+            272.2,
+            0
+          ],
+          [
+            "compileShader",
+            2994.2,
+            0
+          ],
+          [
+            "compileShader",
+            2994.6,
+            0
+          ],
+          [
+            "linkProgram",
+            2994.6,
+            0
+          ],
+          [
+            "compileShader",
+            7444,
+            0
+          ],
+          [
+            "compileShader",
+            7444.4,
+            0
+          ],
+          [
+            "linkProgram",
+            7444.4,
+            0
+          ],
+          [
+            "compileShader",
+            10427.3,
+            0
+          ],
+          [
+            "compileShader",
+            10428,
+            0
+          ],
+          [
+            "linkProgram",
+            10428,
+            0
+          ],
+          [
+            "compileShader",
+            14143.8,
+            0
+          ],
+          [
+            "compileShader",
+            14143.9,
+            0
+          ],
+          [
+            "linkProgram",
+            14143.9,
+            0
+          ],
+          [
+            "compileShader",
+            14260.3,
+            0
+          ],
+          [
+            "compileShader",
+            14260.4,
+            0
+          ],
+          [
+            "linkProgram",
+            14260.4,
+            0.1
+          ],
+          [
+            "compileShader",
+            14269.8,
+            0
+          ],
+          [
+            "compileShader",
+            14270.4,
+            0
+          ],
+          [
+            "linkProgram",
+            14270.4,
+            0
+          ],
+          [
+            "compileShader",
+            14516.7,
+            0
+          ],
+          [
+            "compileShader",
+            14517.1,
+            0
+          ],
+          [
+            "linkProgram",
+            14517.1,
+            0
+          ],
+          [
+            "compileShader",
+            14813.2,
+            0
+          ],
+          [
+            "compileShader",
+            14813.5,
+            0
+          ],
+          [
+            "linkProgram",
+            14813.6,
+            0
+          ],
+          [
+            "compileShader",
+            15127.4,
+            0
+          ],
+          [
+            "compileShader",
+            15127.9,
+            0
+          ],
+          [
+            "linkProgram",
+            15127.9,
+            0.1
+          ],
+          [
+            "compileShader",
+            15431.3,
+            0
+          ],
+          [
+            "compileShader",
+            15431.5,
+            0
+          ],
+          [
+            "linkProgram",
+            15431.5,
+            0
+          ],
+          [
+            "compileShader",
+            15442.8,
+            0
+          ],
+          [
+            "compileShader",
+            15443,
+            0
+          ],
+          [
+            "linkProgram",
+            15443,
+            0
+          ],
+          [
+            "compileShader",
+            15446.4,
+            0
+          ],
+          [
+            "compileShader",
+            15446.5,
+            0
+          ],
+          [
+            "linkProgram",
+            15446.5,
+            0
+          ],
+          [
+            "compileShader",
+            17741.9,
+            0
+          ],
+          [
+            "compileShader",
+            17742.4,
+            0
+          ],
+          [
+            "linkProgram",
+            17742.4,
+            0
+          ],
+          [
+            "compileShader",
+            18013.4,
+            0
+          ],
+          [
+            "compileShader",
+            18013.5,
+            0
+          ],
+          [
+            "linkProgram",
+            18013.5,
+            0
+          ]
+        ],
+        "resources": [],
+        "maxCalls": 381,
+        "meanCalls": 216.9899,
+        "frames": 2287,
+        "ms": 20016.6,
+        "fps": 114.2552,
+        "mean": 8.7523,
+        "p95": 9.6,
+        "max": 946.7,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1337,
+            "vram": 1058,
+            "load": 98
+          },
+          {
+            "ram": 1335,
+            "vram": 1058,
+            "load": 86
+          },
+          {
+            "ram": 1350,
+            "vram": 1046,
+            "load": 92
+          },
+          {
+            "ram": 1368,
+            "vram": 1052,
+            "load": 71
+          },
+          {
+            "ram": 1377,
+            "vram": 1054,
+            "load": 0
+          },
+          {
+            "ram": 1369,
+            "vram": 1050,
+            "load": 93
+          },
+          {
+            "ram": 1390,
+            "vram": 1059,
+            "load": 0
+          },
+          {
+            "ram": 1405,
+            "vram": 1055,
+            "load": 87
+          },
+          {
+            "ram": 1411,
+            "vram": 1060,
+            "load": 69
+          }
+        ],
+        "faults": []
+      },
+      {
+        "test": "gpu-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGPU",
+          "nvidia",
+          "ampere"
+        ],
+        "low1": 1.9637,
+        "low01": 0.9627,
+        "over50": 31,
+        "spikes": [
+          {
+            "second": 4.6,
+            "ms": 146.2,
+            "prevCPU": 144.7,
+            "calls": 168,
+            "programs": 0
+          },
+          {
+            "second": 4.75,
+            "ms": 412.6,
+            "prevCPU": 24.6,
+            "calls": 172,
+            "programs": 0
+          },
+          {
+            "second": 5.15,
+            "ms": 80.4,
+            "prevCPU": 78.8,
+            "calls": 176,
+            "programs": 0
+          },
+          {
+            "second": 5.2333,
+            "ms": 63.7,
+            "prevCPU": 62.7,
+            "calls": 180,
+            "programs": 0
+          },
+          {
+            "second": 5.4,
+            "ms": 83.4,
+            "prevCPU": 81.7,
+            "calls": 200,
+            "programs": 0
+          },
+          {
+            "second": 5.4833,
+            "ms": 63.4,
+            "prevCPU": 62.1,
+            "calls": 204,
+            "programs": 0
+          },
+          {
+            "second": 5.55,
+            "ms": 64.3,
+            "prevCPU": 62.6,
+            "calls": 208,
+            "programs": 0
+          },
+          {
+            "second": 5.6167,
+            "ms": 66,
+            "prevCPU": 63.4,
+            "calls": 212,
+            "programs": 0
+          },
+          {
+            "second": 6.35,
+            "ms": 34.9,
+            "prevCPU": 33.2,
+            "calls": 328,
+            "programs": 0
+          },
+          {
+            "second": 6.45,
+            "ms": 104.7,
+            "prevCPU": 103.2,
+            "calls": 340,
+            "programs": 0
+          },
+          {
+            "second": 6.55,
+            "ms": 81.1,
+            "prevCPU": 48.3,
+            "calls": 344,
+            "programs": 0
+          },
+          {
+            "second": 6.6833,
+            "ms": 47.4,
+            "prevCPU": 46,
+            "calls": 356,
+            "programs": 0
+          },
+          {
+            "second": 6.7333,
+            "ms": 40.2,
+            "prevCPU": 24.9,
+            "calls": 360,
+            "programs": 0
+          },
+          {
+            "second": 7.5333,
+            "ms": 34.1,
+            "prevCPU": 32.7,
+            "calls": 536,
+            "programs": 0
+          },
+          {
+            "second": 7.5667,
+            "ms": 145.1,
+            "prevCPU": 87.4,
+            "calls": 540,
+            "programs": 0
+          },
+          {
+            "second": 9.3,
+            "ms": 46,
+            "prevCPU": 44.4,
+            "calls": 924,
+            "programs": 0
+          },
+          {
+            "second": 9.3333,
+            "ms": 42.9,
+            "prevCPU": 23.3,
+            "calls": 928,
+            "programs": 0
+          },
+          {
+            "second": 10.3,
+            "ms": 58.5,
+            "prevCPU": 56.7,
+            "calls": 1156,
+            "programs": 0
+          },
+          {
+            "second": 10.35,
+            "ms": 90.7,
+            "prevCPU": 16.8,
+            "calls": 1160,
+            "programs": 0
+          },
+          {
+            "second": 11.95,
+            "ms": 67.3,
+            "prevCPU": 65.6,
+            "calls": 1528,
+            "programs": 0
+          },
+          {
+            "second": 12.0167,
+            "ms": 64.4,
+            "prevCPU": 62.7,
+            "calls": 1532,
+            "programs": 0
+          },
+          {
+            "second": 12.0833,
+            "ms": 242.1,
+            "prevCPU": 24.3,
+            "calls": 1536,
+            "programs": 0
+          },
+          {
+            "second": 14.9667,
+            "ms": 49.8,
+            "prevCPU": 48.6,
+            "calls": 2096,
+            "programs": 0
+          },
+          {
+            "second": 15.0167,
+            "ms": 276.4,
+            "prevCPU": 16.7,
+            "calls": 2100,
+            "programs": 0
+          },
+          {
+            "second": 15.3,
+            "ms": 42.4,
+            "prevCPU": 40.8,
+            "calls": 2104,
+            "programs": 0
+          },
+          {
+            "second": 15.3333,
+            "ms": 206.9,
+            "prevCPU": 22.6,
+            "calls": 2108,
+            "programs": 0
+          },
+          {
+            "second": 18.6667,
+            "ms": 36.7,
+            "prevCPU": 34.9,
+            "calls": 2696,
+            "programs": 0
+          },
+          {
+            "second": 18.7,
+            "ms": 36.1,
+            "prevCPU": 34.2,
+            "calls": 2700,
+            "programs": 0
+          },
+          {
+            "second": 18.75,
+            "ms": 95.4,
+            "prevCPU": 35.1,
+            "calls": 2704,
+            "programs": 0
+          },
+          {
+            "second": 18.8333,
+            "ms": 170.1,
+            "prevCPU": 168.1,
+            "calls": 2708,
+            "programs": 0
+          },
+          {
+            "second": 19.0167,
+            "ms": 901.9,
+            "prevCPU": 197.2,
+            "calls": 2712,
+            "programs": 0
+          },
+          {
+            "second": 19.9167,
+            "ms": 825.3,
+            "prevCPU": 237.5,
+            "calls": 2716,
+            "programs": 0
+          },
+          {
+            "second": 20.7333,
+            "ms": 1038.7,
+            "prevCPU": 36.8,
+            "calls": 2720,
+            "programs": 0
+          },
+          {
+            "second": 21.7833,
+            "ms": 43.1,
+            "prevCPU": 25.1,
+            "calls": 2724,
+            "programs": 0
+          },
+          {
+            "second": 21.8167,
+            "ms": 43.4,
+            "prevCPU": 19.1,
+            "calls": 2728,
+            "programs": 0
+          },
+          {
+            "second": 21.8667,
+            "ms": 39.9,
+            "prevCPU": 14.8,
+            "calls": 2732,
+            "programs": 0
+          },
+          {
+            "second": 21.9,
+            "ms": 37,
+            "prevCPU": 16.1,
+            "calls": 2736,
+            "programs": 0
+          },
+          {
+            "second": 21.9333,
+            "ms": 38.4,
+            "prevCPU": 22.1,
+            "calls": 2740,
+            "programs": 0
+          },
+          {
+            "second": 22.0333,
+            "ms": 38.9,
+            "prevCPU": 36.8,
+            "calls": 2752,
+            "programs": 0
+          },
+          {
+            "second": 22.0833,
+            "ms": 37.3,
+            "prevCPU": 34.8,
+            "calls": 2756,
+            "programs": 0
+          },
+          {
+            "second": 22.1167,
+            "ms": 34.2,
+            "prevCPU": 32.5,
+            "calls": 2760,
+            "programs": 0
+          },
+          {
+            "second": 22.15,
+            "ms": 38.6,
+            "prevCPU": 35.9,
+            "calls": 2764,
+            "programs": 0
+          },
+          {
+            "second": 22.1833,
+            "ms": 48.2,
+            "prevCPU": 46,
+            "calls": 2768,
+            "programs": 0
+          },
+          {
+            "second": 22.2333,
+            "ms": 93.7,
+            "prevCPU": 91.5,
+            "calls": 2772,
+            "programs": 0
+          },
+          {
+            "second": 22.3333,
+            "ms": 104.5,
+            "prevCPU": 40.5,
+            "calls": 2776,
+            "programs": 0
+          },
+          {
+            "second": 22.4333,
+            "ms": 110.5,
+            "prevCPU": 108,
+            "calls": 2780,
+            "programs": 0
+          },
+          {
+            "second": 22.55,
+            "ms": 132.7,
+            "prevCPU": 130.3,
+            "calls": 2784,
+            "programs": 0
+          },
+          {
+            "second": 22.6833,
+            "ms": 106.1,
+            "prevCPU": 56.7,
+            "calls": 2788,
+            "programs": 0
+          },
+          {
+            "second": 22.7833,
+            "ms": 49.4,
+            "prevCPU": 47,
+            "calls": 2792,
+            "programs": 0
+          },
+          {
+            "second": 22.8333,
+            "ms": 46.7,
+            "prevCPU": 44.6,
+            "calls": 2796,
+            "programs": 0
+          },
+          {
+            "second": 22.8833,
+            "ms": 45.7,
+            "prevCPU": 43.5,
+            "calls": 2800,
+            "programs": 0
+          },
+          {
+            "second": 22.9333,
+            "ms": 43.6,
+            "prevCPU": 41.3,
+            "calls": 2804,
+            "programs": 0
+          },
+          {
+            "second": 22.9667,
+            "ms": 42.5,
+            "prevCPU": 40.3,
+            "calls": 2808,
+            "programs": 0
+          },
+          {
+            "second": 23.0167,
+            "ms": 47,
+            "prevCPU": 44.9,
+            "calls": 2812,
+            "programs": 0
+          },
+          {
+            "second": 23.0667,
+            "ms": 44,
+            "prevCPU": 42.3,
+            "calls": 2816,
+            "programs": 0
+          },
+          {
+            "second": 23.1,
+            "ms": 38.6,
+            "prevCPU": 36.9,
+            "calls": 2820,
+            "programs": 0
+          },
+          {
+            "second": 23.1333,
+            "ms": 39.1,
+            "prevCPU": 37,
+            "calls": 2824,
+            "programs": 0
+          },
+          {
+            "second": 23.1833,
+            "ms": 46.6,
+            "prevCPU": 44.3,
+            "calls": 2828,
+            "programs": 0
+          },
+          {
+            "second": 23.2333,
+            "ms": 39.7,
+            "prevCPU": 37.5,
+            "calls": 2832,
+            "programs": 0
+          },
+          {
+            "second": 23.2667,
+            "ms": 43.7,
+            "prevCPU": 41.5,
+            "calls": 2836,
+            "programs": 0
+          },
+          {
+            "second": 23.3167,
+            "ms": 53.7,
+            "prevCPU": 50.7,
+            "calls": 2840,
+            "programs": 0
+          },
+          {
+            "second": 23.3667,
+            "ms": 54.4,
+            "prevCPU": 52.2,
+            "calls": 2844,
+            "programs": 0
+          },
+          {
+            "second": 23.4167,
+            "ms": 47,
+            "prevCPU": 44.9,
+            "calls": 2848,
+            "programs": 0
+          },
+          {
+            "second": 23.4667,
+            "ms": 52.2,
+            "prevCPU": 49.1,
+            "calls": 2852,
+            "programs": 0
+          },
+          {
+            "second": 23.5167,
+            "ms": 45.6,
+            "prevCPU": 43.3,
+            "calls": 2856,
+            "programs": 0
+          },
+          {
+            "second": 23.5667,
+            "ms": 44.4,
+            "prevCPU": 42.7,
+            "calls": 2860,
+            "programs": 0
+          },
+          {
+            "second": 23.6,
+            "ms": 40.2,
+            "prevCPU": 38.1,
+            "calls": 2864,
+            "programs": 0
+          },
+          {
+            "second": 23.65,
+            "ms": 47.4,
+            "prevCPU": 45.3,
+            "calls": 2868,
+            "programs": 0
+          },
+          {
+            "second": 23.7,
+            "ms": 48.5,
+            "prevCPU": 46.1,
+            "calls": 2872,
+            "programs": 0
+          },
+          {
+            "second": 23.75,
+            "ms": 40.9,
+            "prevCPU": 38.8,
+            "calls": 2876,
+            "programs": 0
+          },
+          {
+            "second": 23.7833,
+            "ms": 41.1,
+            "prevCPU": 38.7,
+            "calls": 2880,
+            "programs": 0
+          },
+          {
+            "second": 23.8333,
+            "ms": 45.8,
+            "prevCPU": 43.7,
+            "calls": 2884,
+            "programs": 0
+          },
+          {
+            "second": 23.8667,
+            "ms": 39.5,
+            "prevCPU": 37.1,
+            "calls": 2888,
+            "programs": 0
+          },
+          {
+            "second": 23.9667,
+            "ms": 37.3,
+            "prevCPU": 35.2,
+            "calls": 2900,
+            "programs": 0
+          },
+          {
+            "second": 24.0167,
+            "ms": 35.4,
+            "prevCPU": 33.3,
+            "calls": 2904,
+            "programs": 0
+          },
+          {
+            "second": 24.05,
+            "ms": 34.3,
+            "prevCPU": 32.1,
+            "calls": 2908,
+            "programs": 0
+          },
+          {
+            "second": 24.0833,
+            "ms": 33.9,
+            "prevCPU": 31.9,
+            "calls": 2912,
+            "programs": 0
+          }
+        ],
+        "profile": {
+          "maze.path": {
+            "count": 14,
+            "total": 66.3,
+            "peak": 62.3
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 27.8,
+            "peak": 0.8
+          },
+          "maze.clear": {
+            "count": 6150,
+            "total": 35.0,
+            "peak": 0.8
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 67.0,
+            "peak": 0.2
+          },
+          "maze.nearby": {
+            "count": 7612,
+            "total": 63.2,
+            "peak": 1
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 130.7,
+            "peak": 66.9
+          },
+          "paint": {
+            "count": 709,
+            "total": 14749.2,
+            "peak": 227.3
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 410.5,
+            "peak": 66.9
+          },
+          "render": {
+            "count": 709,
+            "total": 13831.3,
+            "peak": 224.7
+          }
+        },
+        "heapDrops": [
+          [
+            5.15,
+            18.2249,
+            80.4
+          ],
+          [
+            5.4,
+            7.5592,
+            83.4
+          ],
+          [
+            5.6167,
+            22.6986,
+            66
+          ],
+          [
+            5.95,
+            24.455,
+            25.6
+          ],
+          [
+            6.3333,
+            27.4124,
+            23.8
+          ],
+          [
+            6.45,
+            3.8329,
+            104.7
+          ],
+          [
+            6.8833,
+            25.906,
+            19.1
+          ],
+          [
+            7.2167,
+            26.7271,
+            17.3
+          ],
+          [
+            7.5667,
+            24.1413,
+            145.1
+          ],
+          [
+            8,
+            24.27,
+            14.2
+          ],
+          [
+            8.35,
+            26.6724,
+            18
+          ],
+          [
+            8.7167,
+            25.8618,
+            13.7
+          ],
+          [
+            9.0833,
+            26.0237,
+            17.1
+          ],
+          [
+            9.3833,
+            28.916,
+            15.3
+          ],
+          [
+            9.75,
+            27.5621,
+            16.8
+          ],
+          [
+            10.1167,
+            26.3376,
+            15
+          ],
+          [
+            10.35,
+            25.2156,
+            90.7
+          ],
+          [
+            10.9,
+            26.8001,
+            16.8
+          ],
+          [
+            11.3167,
+            30.7249,
+            14.2
+          ],
+          [
+            11.7333,
+            27.0006,
+            14.7
+          ],
+          [
+            12.0167,
+            19.6268,
+            64.4
+          ],
+          [
+            12.6333,
+            27.3449,
+            25.4
+          ],
+          [
+            13.0333,
+            27.4153,
+            19.7
+          ],
+          [
+            13.5,
+            28.8726,
+            25.8
+          ],
+          [
+            13.8833,
+            27.5503,
+            17.6
+          ],
+          [
+            14.2833,
+            26.1284,
+            19.2
+          ],
+          [
+            14.7667,
+            27.5373,
+            19.8
+          ],
+          [
+            15.0167,
+            16.1542,
+            276.4
+          ],
+          [
+            15.75,
+            26.094,
+            17.6
+          ],
+          [
+            16.15,
+            27.4666,
+            16.3
+          ],
+          [
+            16.5667,
+            28.8452,
+            30.7
+          ],
+          [
+            17.1,
+            28.9424,
+            24.8
+          ],
+          [
+            17.6,
+            22.4583,
+            22.2
+          ],
+          [
+            18.1,
+            27.5525,
+            17.3
+          ],
+          [
+            18.6167,
+            28.9132,
+            32.2
+          ],
+          [
+            18.8333,
+            5.1345,
+            170.1
+          ],
+          [
+            19.0167,
+            7.7606,
+            901.9
+          ],
+          [
+            21.9,
+            22.6083,
+            37
+          ],
+          [
+            22.3333,
+            23.6541,
+            104.5
+          ],
+          [
+            22.6833,
+            24.8164,
+            106.1
+          ],
+          [
+            23.3167,
+            28.9437,
+            53.7
+          ],
+          [
+            23.9667,
+            29.186,
+            37.3
+          ]
+        ],
+        "shadowUpdates": 0,
+        "prewarm": 0,
+        "shaderWork": [],
+        "resources": [],
+        "maxCalls": 2992,
+        "meanCalls": 1576,
+        "frames": 709,
+        "ms": 20029.2,
+        "fps": 35.3983,
+        "mean": 28.2499,
+        "p95": 47.4,
+        "max": 1038.7,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1829,
+            "vram": 1428,
+            "load": 45
+          },
+          {
+            "ram": 1840,
+            "vram": 1428,
+            "load": 64
+          },
+          {
+            "ram": 1802,
+            "vram": 1428,
+            "load": 49
+          },
+          {
+            "ram": 1803,
+            "vram": 1432,
+            "load": 40
+          },
+          {
+            "ram": 1806,
+            "vram": 1432,
+            "load": 47
+          },
+          {
+            "ram": 1815,
+            "vram": 1432,
+            "load": 42
+          },
+          {
+            "ram": 1823,
+            "vram": 1426,
+            "load": 33
+          },
+          {
+            "ram": 1842,
+            "vram": 1466,
+            "load": 0
+          },
+          {
+            "ram": 1839,
+            "vram": 1450,
+            "load": 22
+          }
+        ],
+        "faults": []
+      }
+    ],
+    "beforeRepeat": [
+      {
+        "test": "gl-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGL",
+          null,
+          null
+        ],
+        "low1": 8.6121,
+        "low01": 1.8068,
+        "over50": 9,
+        "spikes": [
+          {
+            "second": 4.6,
+            "ms": 529.7,
+            "prevCPU": 527.7,
+            "calls": 281,
+            "programs": 246
+          },
+          {
+            "second": 5.1333,
+            "ms": 64.1,
+            "prevCPU": 13.8,
+            "calls": 275,
+            "programs": 246
+          },
+          {
+            "second": 7.5333,
+            "ms": 246.5,
+            "prevCPU": 245,
+            "calls": 211,
+            "programs": 249
+          },
+          {
+            "second": 7.7833,
+            "ms": 100,
+            "prevCPU": 97.8,
+            "calls": 213,
+            "programs": 249
+          },
+          {
+            "second": 11.9833,
+            "ms": 209.1,
+            "prevCPU": 207.4,
+            "calls": 197,
+            "programs": 252
+          },
+          {
+            "second": 14.9667,
+            "ms": 206.1,
+            "prevCPU": 204.5,
+            "calls": 207,
+            "programs": 255
+          },
+          {
+            "second": 18.8,
+            "ms": 238.6,
+            "prevCPU": 237.5,
+            "calls": 258,
+            "programs": 264
+          },
+          {
+            "second": 19.0333,
+            "ms": 717.9,
+            "prevCPU": 716.2,
+            "calls": 365,
+            "programs": 282
+          },
+          {
+            "second": 19.75,
+            "ms": 412.8,
+            "prevCPU": 411.1,
+            "calls": 425,
+            "programs": 291
+          }
+        ],
+        "profile": {
+          "maze.path": {
+            "count": 14,
+            "total": 79.8,
+            "peak": 75.9
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 37.3,
+            "peak": 0.2
+          },
+          "maze.clear": {
+            "count": 10973,
+            "total": 66.5,
+            "peak": 0.2
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 83.0,
+            "peak": 0.4
+          },
+          "maze.nearby": {
+            "count": 7827,
+            "total": 71.2,
+            "peak": 0.2
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 146.7,
+            "peak": 80
+          },
+          "paint": {
+            "count": 2479,
+            "total": 12551.8,
+            "peak": 712.5
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 481.5,
+            "peak": 80.2
+          },
+          "render": {
+            "count": 2479,
+            "total": 9992.6,
+            "peak": 709.9
+          }
+        },
+        "heapDrops": [
+          [
+            5.1333,
+            27.2122,
+            64.1
+          ],
+          [
+            5.7333,
+            22.8225,
+            6.8
+          ],
+          [
+            6.3333,
+            23.219,
+            6.8
+          ],
+          [
+            7,
+            23.4514,
+            7
+          ],
+          [
+            7.7833,
+            2.6185,
+            100
+          ],
+          [
+            8.15,
+            22.7462,
+            6.9
+          ],
+          [
+            9.0833,
+            23.3015,
+            7.1
+          ],
+          [
+            10.0333,
+            24.1257,
+            7
+          ],
+          [
+            10.3667,
+            10.4856,
+            10.6
+          ],
+          [
+            11.4167,
+            24.1018,
+            7
+          ],
+          [
+            12.4667,
+            23.689,
+            7
+          ],
+          [
+            13.2333,
+            23.6481,
+            6.9
+          ],
+          [
+            14,
+            23.6499,
+            6.9
+          ],
+          [
+            14.7833,
+            23.811,
+            7
+          ],
+          [
+            15.65,
+            23.8611,
+            7
+          ],
+          [
+            16.4333,
+            23.6576,
+            6.9
+          ],
+          [
+            17.25,
+            23.7708,
+            6.9
+          ],
+          [
+            17.9833,
+            22.788,
+            5.8
+          ],
+          [
+            18.75,
+            23.432,
+            7.1
+          ],
+          [
+            20.4333,
+            24.0718,
+            6.9
+          ],
+          [
+            21.0833,
+            23.0918,
+            6.9
+          ],
+          [
+            21.9167,
+            23.8038,
+            7.1
+          ],
+          [
+            22.4667,
+            22.8199,
+            6.8
+          ],
+          [
+            23.1167,
+            27.5458,
+            7.2
+          ],
+          [
+            23.7167,
+            23.2621,
+            7
+          ]
+        ],
+        "shadowUpdates": 2479,
+        "prewarm": 240,
+        "shaderWork": [
+          [
+            "compileShader",
+            70.5,
+            0
+          ],
+          [
+            "compileShader",
+            70.8,
+            0
+          ],
+          [
+            "linkProgram",
+            70.8,
+            0
+          ],
+          [
+            "compileShader",
+            304.4,
+            0
+          ],
+          [
+            "compileShader",
+            304.6,
+            0
+          ],
+          [
+            "linkProgram",
+            304.6,
+            0
+          ],
+          [
+            "compileShader",
+            2998,
+            0
+          ],
+          [
+            "compileShader",
+            2998.4,
+            0
+          ],
+          [
+            "linkProgram",
+            2998.4,
+            0.1
+          ],
+          [
+            "compileShader",
+            7442.3,
+            0
+          ],
+          [
+            "compileShader",
+            7442.8,
+            0
+          ],
+          [
+            "linkProgram",
+            7442.8,
+            0.1
+          ],
+          [
+            "compileShader",
+            10421.5,
+            0
+          ],
+          [
+            "compileShader",
+            10421.7,
+            0
+          ],
+          [
+            "linkProgram",
+            10421.7,
+            0
+          ],
+          [
+            "compileShader",
+            14148.6,
+            0
+          ],
+          [
+            "compileShader",
+            14148.6,
+            0
+          ],
+          [
+            "linkProgram",
+            14148.6,
+            0
+          ],
+          [
+            "compileShader",
+            14255.1,
+            0
+          ],
+          [
+            "compileShader",
+            14255.1,
+            0
+          ],
+          [
+            "linkProgram",
+            14255.1,
+            0.1
+          ],
+          [
+            "compileShader",
+            14266.2,
+            0
+          ],
+          [
+            "compileShader",
+            14266.5,
+            0
+          ],
+          [
+            "linkProgram",
+            14266.5,
+            0
+          ],
+          [
+            "compileShader",
+            14498.6,
+            0
+          ],
+          [
+            "compileShader",
+            14499,
+            0
+          ],
+          [
+            "linkProgram",
+            14499,
+            0
+          ],
+          [
+            "compileShader",
+            14714.8,
+            0
+          ],
+          [
+            "compileShader",
+            14715.3,
+            0
+          ],
+          [
+            "linkProgram",
+            14715.3,
+            0
+          ],
+          [
+            "compileShader",
+            14929.9,
+            0
+          ],
+          [
+            "compileShader",
+            14930.2,
+            0
+          ],
+          [
+            "linkProgram",
+            14930.2,
+            0
+          ],
+          [
+            "compileShader",
+            15190.2,
+            0
+          ],
+          [
+            "compileShader",
+            15190.4,
+            0
+          ],
+          [
+            "linkProgram",
+            15190.4,
+            0
+          ],
+          [
+            "compileShader",
+            15199.5,
+            0
+          ],
+          [
+            "compileShader",
+            15199.7,
+            0
+          ],
+          [
+            "linkProgram",
+            15199.7,
+            0
+          ],
+          [
+            "compileShader",
+            15202.3,
+            0
+          ],
+          [
+            "compileShader",
+            15202.3,
+            0
+          ],
+          [
+            "linkProgram",
+            15202.3,
+            0
+          ],
+          [
+            "compileShader",
+            15218.5,
+            0
+          ],
+          [
+            "compileShader",
+            15218.8,
+            0
+          ],
+          [
+            "linkProgram",
+            15218.8,
+            0
+          ],
+          [
+            "compileShader",
+            15412.9,
+            0
+          ],
+          [
+            "compileShader",
+            15413.3,
+            0
+          ],
+          [
+            "linkProgram",
+            15413.3,
+            0
+          ],
+          [
+            "compileShader",
+            15609.7,
+            0
+          ],
+          [
+            "compileShader",
+            15609.8,
+            0
+          ],
+          [
+            "linkProgram",
+            15609.8,
+            0
+          ]
+        ],
+        "resources": [],
+        "maxCalls": 425,
+        "meanCalls": 218.3735,
+        "frames": 2479,
+        "ms": 20021.5,
+        "fps": 123.8169,
+        "mean": 8.0764,
+        "p95": 7.8,
+        "max": 717.9,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1318,
+            "vram": 1235,
+            "load": 96,
+            "mhz": 1740,
+            "power": 70.13,
+            "temp": 76
+          },
+          {
+            "ram": 1321,
+            "vram": 1165,
+            "load": 98,
+            "mhz": 1717,
+            "power": 58.2,
+            "temp": 77
+          },
+          {
+            "ram": 1324,
+            "vram": 1148,
+            "load": 96,
+            "mhz": 1687,
+            "power": 70,
+            "temp": 79
+          },
+          {
+            "ram": 1327,
+            "vram": 1064,
+            "load": 93,
+            "mhz": 1785,
+            "power": 62.33,
+            "temp": 79
+          },
+          {
+            "ram": 1331,
+            "vram": 981,
+            "load": 94,
+            "mhz": 1732,
+            "power": 69.97,
+            "temp": 81
+          },
+          {
+            "ram": 1343,
+            "vram": 975,
+            "load": 97,
+            "mhz": 1725,
+            "power": 70.15,
+            "temp": 81
+          },
+          {
+            "ram": 1357,
+            "vram": 999,
+            "load": 96,
+            "mhz": 1725,
+            "power": 70.04,
+            "temp": 82
+          },
+          {
+            "ram": 1380,
+            "vram": 984,
+            "load": 96,
+            "mhz": 1672,
+            "power": 60.04,
+            "temp": 81
+          },
+          {
+            "ram": 1388,
+            "vram": 993,
+            "load": 95,
+            "mhz": 1650,
+            "power": 69.86,
+            "temp": 83
+          }
+        ],
+        "faults": []
+      }
+    ],
+    "after": [
+      {
+        "test": "gl-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGL",
+          null,
+          null
+        ],
+        "low1": 88.4686,
+        "low01": 62.7615,
+        "over50": 0,
+        "spikes": [],
+        "profile": {
+          "maze.path": {
+            "count": 24,
+            "total": 3.8,
+            "peak": 0.9
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 35.7,
+            "peak": 0.2
+          },
+          "maze.clear": {
+            "count": 12374,
+            "total": 69.7,
+            "peak": 0.2
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 89.8,
+            "peak": 0.3
+          },
+          "maze.nearby": {
+            "count": 8019,
+            "total": 81.5,
+            "peak": 0.2
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 64.4,
+            "peak": 3.2
+          },
+          "paint": {
+            "count": 2850,
+            "total": 10710.8,
+            "peak": 15.7
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 406.3,
+            "peak": 3.5
+          },
+          "render": {
+            "count": 2850,
+            "total": 8097.1,
+            "peak": 14
+          }
+        },
+        "heapDrops": [
+          [
+            4.9167,
+            22.5319,
+            6.8
+          ],
+          [
+            5.4167,
+            22.7607,
+            7
+          ],
+          [
+            5.9833,
+            23.014,
+            6.8
+          ],
+          [
+            6.5833,
+            23.4,
+            7
+          ],
+          [
+            7.2,
+            23.0383,
+            8.1
+          ],
+          [
+            7.8,
+            23.4743,
+            7
+          ],
+          [
+            8.6167,
+            23.7216,
+            8.6
+          ],
+          [
+            9.45,
+            23.7639,
+            7
+          ],
+          [
+            10.2833,
+            23.8709,
+            6.9
+          ],
+          [
+            10.6167,
+            12.6348,
+            6.9
+          ],
+          [
+            11.5167,
+            24.0449,
+            6.9
+          ],
+          [
+            12.2833,
+            23.4429,
+            6.9
+          ],
+          [
+            12.95,
+            23.401,
+            6.9
+          ],
+          [
+            13.6167,
+            23.1904,
+            7.1
+          ],
+          [
+            14.2333,
+            23.3803,
+            6.9
+          ],
+          [
+            14.9,
+            23.4837,
+            7
+          ],
+          [
+            15.5667,
+            23.3463,
+            7.1
+          ],
+          [
+            16.2833,
+            23.5449,
+            7
+          ],
+          [
+            17,
+            23.5613,
+            6.7
+          ],
+          [
+            17.7167,
+            23.601,
+            6.9
+          ],
+          [
+            18.45,
+            23.4026,
+            6.9
+          ],
+          [
+            19,
+            21.8959,
+            6.8
+          ],
+          [
+            19.3667,
+            22.1385,
+            6.4
+          ],
+          [
+            19.7667,
+            21.512,
+            7.1
+          ],
+          [
+            20.2,
+            22.9905,
+            7.1
+          ],
+          [
+            20.8,
+            24.8471,
+            5.4
+          ],
+          [
+            21.5167,
+            23.5399,
+            7.1
+          ],
+          [
+            22.3667,
+            28.7786,
+            10.4
+          ],
+          [
+            22.8,
+            22.6802,
+            6.9
+          ],
+          [
+            23.3667,
+            22.7916,
+            6.9
+          ],
+          [
+            24.0333,
+            23.9629,
+            7.1
+          ]
+        ],
+        "shadowUpdates": 2850,
+        "prewarm": 339,
+        "shaderWork": [],
+        "resources": [],
+        "maxCalls": 430,
+        "meanCalls": 229.1474,
+        "frames": 2850,
+        "ms": 20020.5,
+        "fps": 142.3541,
+        "mean": 7.0247,
+        "p95": 8.2,
+        "max": 16.8,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1328,
+            "vram": 1099,
+            "load": 99,
+            "mhz": 1642,
+            "power": 70.04,
+            "temp": 78
+          },
+          {
+            "ram": 1335,
+            "vram": 1106,
+            "load": 95,
+            "mhz": 1620,
+            "power": 69.2,
+            "temp": 80
+          },
+          {
+            "ram": 1341,
+            "vram": 1055,
+            "load": 95,
+            "mhz": 1710,
+            "power": 69.73,
+            "temp": 82
+          },
+          {
+            "ram": 1340,
+            "vram": 1056,
+            "load": 98,
+            "mhz": 1702,
+            "power": 69.63,
+            "temp": 82
+          },
+          {
+            "ram": 1346,
+            "vram": 1062,
+            "load": 97,
+            "mhz": 1702,
+            "power": 69.61,
+            "temp": 83
+          },
+          {
+            "ram": 1350,
+            "vram": 1062,
+            "load": 93,
+            "mhz": 1672,
+            "power": 69.69,
+            "temp": 83
+          },
+          {
+            "ram": 1358,
+            "vram": 1061,
+            "load": 96,
+            "mhz": 1672,
+            "power": 69.69,
+            "temp": 84
+          },
+          {
+            "ram": 1371,
+            "vram": 1058,
+            "load": 93,
+            "mhz": 1710,
+            "power": 69.64,
+            "temp": 84
+          },
+          {
+            "ram": 1377,
+            "vram": 1166,
+            "load": 94,
+            "mhz": 1717,
+            "power": 69.54,
+            "temp": 85
+          }
+        ],
+        "faults": []
+      },
+      {
+        "test": "gpu-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGPU",
+          "nvidia",
+          "ampere"
+        ],
+        "low1": 3.1183,
+        "low01": 1.4073,
+        "over50": 21,
+        "spikes": [
+          {
+            "second": 4.6167,
+            "ms": 109.1,
+            "prevCPU": 108.2,
+            "calls": 181,
+            "programs": 0
+          },
+          {
+            "second": 4.7333,
+            "ms": 472.2,
+            "prevCPU": 38.8,
+            "calls": 185,
+            "programs": 0
+          },
+          {
+            "second": 6.2167,
+            "ms": 70.8,
+            "prevCPU": 70,
+            "calls": 365,
+            "programs": 0
+          },
+          {
+            "second": 6.2833,
+            "ms": 101.5,
+            "prevCPU": 98.8,
+            "calls": 369,
+            "programs": 0
+          },
+          {
+            "second": 6.6833,
+            "ms": 48.3,
+            "prevCPU": 47.6,
+            "calls": 421,
+            "programs": 0
+          },
+          {
+            "second": 6.7333,
+            "ms": 37.8,
+            "prevCPU": 24.6,
+            "calls": 425,
+            "programs": 0
+          },
+          {
+            "second": 7.2667,
+            "ms": 121.6,
+            "prevCPU": 120.6,
+            "calls": 537,
+            "programs": 0
+          },
+          {
+            "second": 7.3833,
+            "ms": 62.6,
+            "prevCPU": 29.1,
+            "calls": 541,
+            "programs": 0
+          },
+          {
+            "second": 7.5333,
+            "ms": 39,
+            "prevCPU": 38.3,
+            "calls": 565,
+            "programs": 0
+          },
+          {
+            "second": 7.5833,
+            "ms": 217.2,
+            "prevCPU": 27.6,
+            "calls": 569,
+            "programs": 0
+          },
+          {
+            "second": 9.3,
+            "ms": 52.5,
+            "prevCPU": 51.4,
+            "calls": 921,
+            "programs": 0
+          },
+          {
+            "second": 9.35,
+            "ms": 40.8,
+            "prevCPU": 24.7,
+            "calls": 925,
+            "programs": 0
+          },
+          {
+            "second": 10.4333,
+            "ms": 77.7,
+            "prevCPU": 76.8,
+            "calls": 1165,
+            "programs": 0
+          },
+          {
+            "second": 10.5,
+            "ms": 66.9,
+            "prevCPU": 15,
+            "calls": 1169,
+            "programs": 0
+          },
+          {
+            "second": 11.9667,
+            "ms": 45,
+            "prevCPU": 44.3,
+            "calls": 1505,
+            "programs": 0
+          },
+          {
+            "second": 12,
+            "ms": 50.8,
+            "prevCPU": 49.5,
+            "calls": 1509,
+            "programs": 0
+          },
+          {
+            "second": 12.0667,
+            "ms": 294.9,
+            "prevCPU": 293.1,
+            "calls": 1517,
+            "programs": 0
+          },
+          {
+            "second": 14.9667,
+            "ms": 56.7,
+            "prevCPU": 55.9,
+            "calls": 1993,
+            "programs": 0
+          },
+          {
+            "second": 15.0167,
+            "ms": 328,
+            "prevCPU": 27.5,
+            "calls": 1997,
+            "programs": 0
+          },
+          {
+            "second": 15.35,
+            "ms": 47.7,
+            "prevCPU": 46.7,
+            "calls": 2001,
+            "programs": 0
+          },
+          {
+            "second": 15.4167,
+            "ms": 230.9,
+            "prevCPU": 230.1,
+            "calls": 2009,
+            "programs": 0
+          },
+          {
+            "second": 18.8167,
+            "ms": 69.2,
+            "prevCPU": 68.8,
+            "calls": 2661,
+            "programs": 0
+          },
+          {
+            "second": 18.9,
+            "ms": 132.2,
+            "prevCPU": 131.7,
+            "calls": 2665,
+            "programs": 0
+          },
+          {
+            "second": 19.0167,
+            "ms": 302.7,
+            "prevCPU": 45.3,
+            "calls": 2669,
+            "programs": 0
+          },
+          {
+            "second": 19.3333,
+            "ms": 197.5,
+            "prevCPU": 196,
+            "calls": 2673,
+            "programs": 0
+          },
+          {
+            "second": 19.5167,
+            "ms": 710.6,
+            "prevCPU": 35.1,
+            "calls": 2677,
+            "programs": 0
+          },
+          {
+            "second": 20.2333,
+            "ms": 58.1,
+            "prevCPU": 56.8,
+            "calls": 2681,
+            "programs": 0
+          }
+        ],
+        "profile": {
+          "maze.path": {
+            "count": 24,
+            "total": 5.7,
+            "peak": 1.1
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 33.2,
+            "peak": 0.1
+          },
+          "maze.clear": {
+            "count": 7063,
+            "total": 32.6,
+            "peak": 0.2
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 74.0,
+            "peak": 0.8
+          },
+          "maze.nearby": {
+            "count": 7664,
+            "total": 75.6,
+            "peak": 0.2
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 69.6,
+            "peak": 4.5
+          },
+          "paint": {
+            "count": 849,
+            "total": 16954.3,
+            "peak": 292.8
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 382.0,
+            "peak": 4.6
+          },
+          "render": {
+            "count": 849,
+            "total": 15910.6,
+            "peak": 291.8
+          }
+        },
+        "heapDrops": [
+          [
+            4.5833,
+            21.0831,
+            25.8
+          ],
+          [
+            5.4167,
+            24.1704,
+            19.7
+          ],
+          [
+            5.7333,
+            26.919,
+            30.2
+          ],
+          [
+            6.0167,
+            24.9044,
+            22.7
+          ],
+          [
+            6.2833,
+            28.5672,
+            101.5
+          ],
+          [
+            6.6833,
+            15.0639,
+            48.3
+          ],
+          [
+            7.0667,
+            26.5455,
+            15
+          ],
+          [
+            7.2667,
+            3.4072,
+            121.6
+          ],
+          [
+            7.5333,
+            19.6251,
+            39
+          ],
+          [
+            8.0667,
+            25.3628,
+            17
+          ],
+          [
+            8.4833,
+            27.1351,
+            18.5
+          ],
+          [
+            8.8667,
+            25.8665,
+            15.1
+          ],
+          [
+            9.1667,
+            25.9795,
+            15.1
+          ],
+          [
+            9.45,
+            22.6991,
+            17.5
+          ],
+          [
+            9.8167,
+            24.8827,
+            22.3
+          ],
+          [
+            10.2,
+            27.6643,
+            18.3
+          ],
+          [
+            10.5,
+            25.8056,
+            66.9
+          ],
+          [
+            11.0167,
+            26.7799,
+            14
+          ],
+          [
+            11.4333,
+            27.0457,
+            15
+          ],
+          [
+            11.8833,
+            27.7737,
+            20.5
+          ],
+          [
+            12.0667,
+            27.3694,
+            294.9
+          ],
+          [
+            12.85,
+            27.3492,
+            19.2
+          ],
+          [
+            13.2167,
+            26.0132,
+            17.4
+          ],
+          [
+            13.65,
+            26.9546,
+            22.1
+          ],
+          [
+            14.2,
+            27.3569,
+            25.9
+          ],
+          [
+            14.7667,
+            28.5865,
+            29.2
+          ],
+          [
+            15.0167,
+            23.8522,
+            328
+          ],
+          [
+            15.9,
+            27.4396,
+            15.7
+          ],
+          [
+            16.3333,
+            28.8081,
+            26.8
+          ],
+          [
+            16.9167,
+            27.4622,
+            25
+          ],
+          [
+            17.3333,
+            26.1468,
+            17
+          ],
+          [
+            17.75,
+            26.1398,
+            15.8
+          ],
+          [
+            18.1833,
+            26.1295,
+            15.6
+          ],
+          [
+            18.5333,
+            26.1344,
+            17
+          ],
+          [
+            18.8167,
+            15.7646,
+            69.2
+          ],
+          [
+            19.0167,
+            26.9135,
+            302.7
+          ],
+          [
+            20.2333,
+            16.5142,
+            58.1
+          ],
+          [
+            20.55,
+            27.1531,
+            19.3
+          ],
+          [
+            21.0667,
+            27.3636,
+            23.6
+          ],
+          [
+            21.4667,
+            27.5827,
+            19.8
+          ],
+          [
+            21.9167,
+            27.6195,
+            17.9
+          ],
+          [
+            22.3167,
+            26.9056,
+            20.3
+          ],
+          [
+            22.6667,
+            27.4301,
+            25.4
+          ],
+          [
+            23.0167,
+            25.1905,
+            25.6
+          ],
+          [
+            23.3333,
+            25.2743,
+            21.4
+          ],
+          [
+            23.6167,
+            25.4351,
+            21.2
+          ],
+          [
+            23.9,
+            26.6656,
+            17.9
+          ],
+          [
+            24.3833,
+            27.1639,
+            13.4
+          ]
+        ],
+        "shadowUpdates": 0,
+        "prewarm": 0,
+        "shaderWork": [],
+        "resources": [],
+        "maxCalls": 3561,
+        "meanCalls": 1865,
+        "frames": 849,
+        "ms": 20037.5,
+        "fps": 42.3706,
+        "mean": 23.6013,
+        "p95": 29.8,
+        "max": 710.6,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1878,
+            "vram": 1550,
+            "load": 47,
+            "mhz": 1950,
+            "power": 52.58,
+            "temp": 71
+          },
+          {
+            "ram": 1890,
+            "vram": 1547,
+            "load": 58,
+            "mhz": 1935,
+            "power": 50.16,
+            "temp": 73
+          },
+          {
+            "ram": 1844,
+            "vram": 1507,
+            "load": 50,
+            "mhz": 1935,
+            "power": 58.54,
+            "temp": 76
+          },
+          {
+            "ram": 1842,
+            "vram": 1517,
+            "load": 55,
+            "mhz": 1935,
+            "power": 48.14,
+            "temp": 74
+          },
+          {
+            "ram": 1849,
+            "vram": 1452,
+            "load": 54,
+            "mhz": 1935,
+            "power": 54.35,
+            "temp": 75
+          },
+          {
+            "ram": 1862,
+            "vram": 1433,
+            "load": 56,
+            "mhz": 1935,
+            "power": 59.48,
+            "temp": 75
+          },
+          {
+            "ram": 1868,
+            "vram": 1512,
+            "load": 54,
+            "mhz": 1927,
+            "power": 63.43,
+            "temp": 78
+          },
+          {
+            "ram": 1902,
+            "vram": 1514,
+            "load": 51,
+            "mhz": 1935,
+            "power": 39.3,
+            "temp": 76
+          },
+          {
+            "ram": 1909,
+            "vram": 1482,
+            "load": 46,
+            "mhz": 1927,
+            "power": 58.4,
+            "temp": 79
+          }
+        ],
+        "faults": []
+      }
+    ],
+    "afterRepeat": [
+      {
+        "test": "gl-2-1920",
+        "setup": [
+          2,
+          1920,
+          1080,
+          "WebGL",
+          null,
+          null
+        ],
+        "low1": 82.2695,
+        "low01": 64.2398,
+        "over50": 0,
+        "spikes": [],
+        "profile": {
+          "maze.path": {
+            "count": 24,
+            "total": 5.1,
+            "peak": 0.8
+          },
+          "maze.move": {
+            "count": 3975,
+            "total": 35.8,
+            "peak": 0.2
+          },
+          "maze.clear": {
+            "count": 12242,
+            "total": 80.7,
+            "peak": 0.2
+          },
+          "maze.update": {
+            "count": 1201,
+            "total": 89.6,
+            "peak": 0.3
+          },
+          "maze.nearby": {
+            "count": 7973,
+            "total": 86.5,
+            "peak": 0.2
+          },
+          "creatures": {
+            "count": 1201,
+            "total": 71.0,
+            "peak": 3.2
+          },
+          "paint": {
+            "count": 2803,
+            "total": 12175.7,
+            "peak": 14.5
+          },
+          "simulation": {
+            "count": 1201,
+            "total": 432.2,
+            "peak": 3.5
+          },
+          "render": {
+            "count": 2803,
+            "total": 9280.7,
+            "peak": 11.1
+          }
+        },
+        "heapDrops": [
+          [
+            5.0167,
+            22.5624,
+            7
+          ],
+          [
+            5.5667,
+            22.8888,
+            7
+          ],
+          [
+            6.1833,
+            25.9498,
+            6.7
+          ],
+          [
+            6.8333,
+            23.3859,
+            6.9
+          ],
+          [
+            7.4333,
+            23.2269,
+            7.1
+          ],
+          [
+            8.1,
+            23.6899,
+            6.4
+          ],
+          [
+            8.9333,
+            23.7454,
+            6.9
+          ],
+          [
+            9.7667,
+            23.8406,
+            6.9
+          ],
+          [
+            10.6667,
+            30.5599,
+            7.7
+          ],
+          [
+            11.6,
+            23.8884,
+            6.5
+          ],
+          [
+            12.3833,
+            23.4436,
+            6.9
+          ],
+          [
+            13,
+            23.1313,
+            6.9
+          ],
+          [
+            13.6667,
+            23.0234,
+            7
+          ],
+          [
+            14.3333,
+            23.2033,
+            7
+          ],
+          [
+            15,
+            23.1834,
+            7
+          ],
+          [
+            15.6667,
+            23.4779,
+            7
+          ],
+          [
+            16.3333,
+            23.3615,
+            7
+          ],
+          [
+            17.05,
+            23.4996,
+            7.1
+          ],
+          [
+            17.7667,
+            23.4948,
+            7
+          ],
+          [
+            18.5833,
+            25.8889,
+            7.5
+          ],
+          [
+            19.3,
+            28.8965,
+            9.7
+          ],
+          [
+            19.95,
+            28.2913,
+            9.9
+          ],
+          [
+            20.4333,
+            23.1817,
+            6.9
+          ],
+          [
+            21.05,
+            23.3605,
+            7
+          ],
+          [
+            21.7667,
+            23.7264,
+            6.9
+          ],
+          [
+            22.4833,
+            28.6421,
+            8.3
+          ],
+          [
+            22.9833,
+            23.0322,
+            6.7
+          ],
+          [
+            23.5833,
+            26.6158,
+            6.9
+          ],
+          [
+            24.3167,
+            23.8388,
+            7
+          ]
+        ],
+        "shadowUpdates": 2803,
+        "prewarm": 339,
+        "shaderWork": [],
+        "resources": [],
+        "maxCalls": 432,
+        "meanCalls": 226.8302,
+        "frames": 2803,
+        "ms": 20015.4,
+        "fps": 140.0422,
+        "mean": 7.1407,
+        "p95": 8.7,
+        "max": 16.7,
+        "health": 100,
+        "samples": [
+          {
+            "ram": 1331,
+            "vram": 1149,
+            "load": 98,
+            "mhz": 1657,
+            "power": 69.52,
+            "temp": 78
+          },
+          {
+            "ram": 1336,
+            "vram": 1025,
+            "load": 97,
+            "mhz": 1695,
+            "power": 70.04,
+            "temp": 80
+          },
+          {
+            "ram": 1341,
+            "vram": 1007,
+            "load": 97,
+            "mhz": 1687,
+            "power": 69.98,
+            "temp": 81
+          },
+          {
+            "ram": 1339,
+            "vram": 1011,
+            "load": 94,
+            "mhz": 1695,
+            "power": 70,
+            "temp": 82
+          },
+          {
+            "ram": 1344,
+            "vram": 1013,
+            "load": 95,
+            "mhz": 1702,
+            "power": 69.9,
+            "temp": 83
+          },
+          {
+            "ram": 1346,
+            "vram": 1012,
+            "load": 97,
+            "mhz": 1687,
+            "power": 69.89,
+            "temp": 83
+          },
+          {
+            "ram": 1350,
+            "vram": 1003,
+            "load": 92,
+            "mhz": 1710,
+            "power": 69.66,
+            "temp": 84
+          },
+          {
+            "ram": 1354,
+            "vram": 1009,
+            "load": 97,
+            "mhz": 1642,
+            "power": 70.04,
+            "temp": 85
+          },
+          {
+            "ram": 1358,
+            "vram": 1007,
+            "load": 92,
+            "mhz": 1695,
+            "power": 69.74,
+            "temp": 85
+          }
+        ],
+        "faults": []
+      }
+    ]
+  },
+  "webglProfile": {
+    "paintCPU": {
+      "n": 982,
+      "mean": 3.837,
+      "p99": 7.7,
+      "max": 14.6
+    },
+    "shadowCPU": {
+      "n": 1964,
+      "mean": 0.2597,
+      "p99": 1.2,
+      "max": 1.5
+    },
+    "shadowDraws": {
+      "n": 1964,
+      "mean": 38.6955,
+      "p99": 123,
+      "max": 130
+    },
+    "draws": {
+      "n": 982,
+      "mean": 234.8422,
+      "p99": 423,
+      "max": 428
+    },
+    "gpuMS": {
+      "n": 979,
+      "mean": 6.0998,
+      "p99": 8.3814,
+      "max": 11.1759
+    },
+    "links": [],
+    "slow": [],
+    "damage": 0,
+    "flare": 1,
+    "repels": 3,
+    "textures": 49,
+    "gc": {
+      "MinorGC": {
+        "count": 18,
+        "ms": 11.994,
+        "peak": 1.291
+      },
+      "MajorGC": {
+        "count": 1,
+        "ms": 5.561,
+        "peak": 5.561
+      }
+    }
+  },
+  "extended": [
+    {
+      "mode": "story",
+      "seed": "DELTA",
+      "seconds": 583.5,
+      "meters": 2905,
+      "injuries": 7,
+      "damage": 154,
+      "kits": 3,
+      "pursuits": 15,
+      "remaining": {
+        "health": 66,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 2432,
+        "found": 2425,
+        "occluded": 0,
+        "legs": 8,
+        "coverage": 99.7,
+        "direct": 1736,
+        "estimated": 2628.8,
+        "walked": 2730.9,
+        "stale": 4
+      }
+    },
+    {
+      "mode": "quick",
+      "seed": "DELTA",
+      "seconds": 305.8,
+      "meters": 1623,
+      "injuries": 5,
+      "damage": 100,
+      "kits": 1,
+      "pursuits": 8,
+      "remaining": {
+        "health": 40,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 2
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 1386,
+        "found": 1386,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 100,
+        "direct": 821.9,
+        "estimated": 1241.3,
+        "walked": 1469.5,
+        "stale": 1
+      }
+    },
+    {
+      "mode": "daily",
+      "seed": "2026-08-20",
+      "seconds": 479.1,
+      "meters": 2330,
+      "injuries": 4,
+      "damage": 88,
+      "kits": 2,
+      "pursuits": 14,
+      "remaining": {
+        "health": 92,
+        "meds": 1,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4421,
+        "found": 4394,
+        "occluded": 0,
+        "legs": 8,
+        "coverage": 99.4,
+        "direct": 1821.8,
+        "estimated": 2336,
+        "walked": 2250.7,
+        "stale": 2
+      }
+    },
+    {
+      "mode": "nightmare",
+      "seed": "DELTA",
+      "seconds": 530.5,
+      "meters": 2652,
+      "injuries": 8,
+      "damage": 192,
+      "kits": 4,
+      "pursuits": 10,
+      "remaining": {
+        "health": 68,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4917,
+        "found": 4891,
+        "occluded": 0,
+        "legs": 8,
+        "coverage": 99.5,
+        "direct": 1871.3,
+        "estimated": 2736.9,
+        "walked": 2573.6,
+        "stale": 2
+      }
+    },
+    {
+      "mode": "endless",
+      "seed": "DELTA",
+      "seconds": 331.2,
+      "meters": 5,
+      "injuries": 5,
+      "damage": 140,
+      "kits": 1,
+      "pursuits": 1,
+      "remaining": {
+        "health": 0,
+        "meds": 0,
+        "durability": 3,
+        "flares": 1,
+        "stones": 3,
+        "cells": 0
+      },
+      "result": "Taken",
+      "navigation": {
+        "samples": 0,
+        "found": 0,
+        "occluded": 0,
+        "legs": 0,
+        "coverage": null,
+        "direct": 0,
+        "estimated": 0,
+        "walked": 0,
+        "stale": 0
+      }
+    },
+    {
+      "mode": "exploration",
+      "seed": "DELTA",
+      "seconds": 434.9,
+      "meters": 2281,
+      "injuries": 0,
+      "damage": 0,
+      "kits": 0,
+      "pursuits": 0,
+      "remaining": {
+        "health": 100,
+        "meds": 2,
+        "durability": 3,
+        "flares": 1,
+        "stones": 8,
+        "cells": 2
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 3198,
+        "found": 3193,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 99.8,
+        "direct": 1142.7,
+        "estimated": 1838.7,
+        "walked": 1726.9,
+        "stale": 0
+      }
+    },
+    {
+      "mode": "story",
+      "seed": "BOREAL",
+      "seconds": 540.6,
+      "meters": 2659,
+      "injuries": 8,
+      "damage": 176,
+      "kits": 4,
+      "pursuits": 12,
+      "remaining": {
+        "health": 84,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 1,
+        "cells": 2
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 1954,
+        "found": 1947,
+        "occluded": 0,
+        "legs": 7,
+        "coverage": 99.6,
+        "direct": 1723.3,
+        "estimated": 2192.2,
+        "walked": 2471.4,
+        "stale": 1
+      }
+    },
+    {
+      "mode": "quick",
+      "seed": "CEDAR",
+      "seconds": 315.8,
+      "meters": 1658,
+      "injuries": 1,
+      "damage": 20,
+      "kits": 0,
+      "pursuits": 9,
+      "remaining": {
+        "health": 80,
+        "meds": 1,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 1631,
+        "found": 1611,
+        "occluded": 0,
+        "legs": 4,
+        "coverage": 98.8,
+        "direct": 884.4,
+        "estimated": 1115.2,
+        "walked": 1501.6,
+        "stale": 6
+      }
+    },
+    {
+      "mode": "daily",
+      "seed": "2026-08-21",
+      "seconds": 538,
+      "meters": 2598,
+      "injuries": 6,
+      "damage": 132,
+      "kits": 3,
+      "pursuits": 11,
+      "remaining": {
+        "health": 88,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 5014,
+        "found": 4988,
+        "occluded": 0,
+        "legs": 8,
+        "coverage": 99.5,
+        "direct": 1813.2,
+        "estimated": 2380.3,
+        "walked": 2519.3,
+        "stale": 20
+      }
+    },
+    {
+      "mode": "nightmare",
+      "seed": "ORBIT",
+      "seconds": 502.1,
+      "meters": 2478,
+      "injuries": 9,
+      "damage": 216,
+      "kits": 4,
+      "pursuits": 9,
+      "remaining": {
+        "health": 44,
+        "meds": 0,
+        "durability": 0,
+        "flares": 0,
+        "stones": 0,
+        "cells": 1
+      },
+      "result": "Escaped",
+      "navigation": {
+        "samples": 4616,
+        "found": 4589,
+        "occluded": 0,
+        "legs": 8,
+        "coverage": 99.4,
+        "direct": 1871.6,
+        "estimated": 2500.3,
+        "walked": 2400.1,
+        "stale": 1
+      }
+    }
+  ],
+  "direct": {
+    "mode": "story",
+    "seed": "DELTA",
+    "timings": [
+      68.3,
+      196.6,
+      407.3
+    ],
+    "puzzles": [
+      "Rotor crossing",
+      "Compression crossing",
+      "Fuse platform",
+      "Capacitor",
+      "Inlet valve",
+      "Drain valve"
+    ],
+    "seconds": 571.2,
+    "meters": 2857,
+    "lowest": 34,
+    "injuries": 9,
+    "damage": 198,
+    "kits": 4,
+    "hunters": 4,
+    "pursuit": 328.1,
+    "pursuits": 15,
+    "contacts": 12,
+    "facing": 12,
+    "los": 294.5,
+    "stats": {
+      "damage": 198,
+      "kits": 4,
+      "cells": 0,
+      "stones": 4,
+      "strikes": 7,
+      "repels": 7,
+      "flares": 1,
+      "lured": 1,
+      "encounters": 27,
+      "chase": 328.1167,
+      "usedLight": 48.9333
+    },
+    "remaining": {
+      "health": 62,
+      "meds": 0,
+      "durability": 0,
+      "flares": 0,
+      "stones": 1,
+      "cells": 1
+    },
+    "rank": "C",
+    "score": 276,
+    "stages": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "checkpoints": [
+      22,
+      45.4,
+      195.5,
+      321.5,
+      405.3,
+      406.5
+    ],
+    "loot": [
+      [
+        "stone",
+        511.9
+      ]
+    ],
+    "guideSteps": 13177,
+    "skips": [
+      "intro",
+      "escape"
+    ],
+    "result": "Escaped",
+    "navigation": {
+      "samples": 2202,
+      "found": 2195,
+      "occluded": 0,
+      "legs": 6,
+      "coverage": 99.7,
+      "direct": 1489.3,
+      "estimated": 2289.5,
+      "walked": 2354.9,
+      "stale": 0
+    },
+    "setupMs": 3398,
+    "tickUs": 312
+  },
+  "overnight": {
+    "mode": "story",
+    "seed": "DELTA",
+    "timings": [
+      68.4,
+      1441.5,
+      1674.4
+    ],
+    "puzzles": [
+      "Rotor crossing",
+      "Compression crossing",
+      "Fuse platform",
+      "Capacitor",
+      "Inlet valve",
+      "Drain valve"
+    ],
+    "seconds": 1883.2,
+    "meters": 3196,
+    "lowest": 13,
+    "injuries": 10,
+    "damage": 247,
+    "kits": 4,
+    "hunters": 8,
+    "pursuit": 385.9,
+    "pursuits": 14,
+    "contacts": 9,
+    "facing": 9,
+    "los": 346.5,
+    "stats": {
+      "damage": 247,
+      "kits": 4,
+      "cells": 0,
+      "stones": 4,
+      "strikes": 7,
+      "repels": 6,
+      "flares": 1,
+      "lured": 1,
+      "encounters": 29,
+      "chase": 385.8833,
+      "usedLight": 35.1833
+    },
+    "remaining": {
+      "health": 13,
+      "meds": 0,
+      "durability": 0,
+      "flares": 0,
+      "stones": 1,
+      "cells": 1
+    },
+    "rank": "D",
+    "score": 97,
+    "stages": [
+      1,
+      2,
+      3,
+      4,
+      3,
+      5,
+      6,
+      7
+    ],
+    "checkpoints": [
+      22,
+      45.4,
+      1440.5,
+      1589.2,
+      1671.9,
+      1673.6
+    ],
+    "loot": [
+      [
+        "stone",
+        1809.3
+      ]
+    ],
+    "guideSteps": 12351,
+    "skips": [
+      "intro",
+      "escape"
+    ],
+    "result": "Escaped",
+    "navigation": {
+      "samples": 2065,
+      "found": 2058,
+      "occluded": 0,
+      "legs": 6,
+      "coverage": 99.7,
+      "direct": 1425.4,
+      "estimated": 2092.1,
+      "walked": 2438.9,
+      "stale": 5
+    },
+    "setupMs": 414,
+    "tickUs": 110
+  },
+  "exposed": [
+    {
+      "mode": "story",
+      "seed": "DELTA",
+      "seconds": 229.4,
+      "meters": 1067,
+      "injuries": 5,
+      "damage": 100,
+      "kits": 0,
+      "pursuits": 4,
+      "remaining": {
+        "health": 0,
+        "meds": 2,
+        "durability": 4,
+        "flares": 1,
+        "stones": 3,
+        "cells": 1
+      },
+      "result": "Taken",
+      "navigation": {
+        "samples": 470,
+        "found": 463,
+        "occluded": 0,
+        "legs": 2,
+        "coverage": 98.5,
+        "direct": 324.7,
+        "estimated": 511.9,
+        "walked": 519.8,
+        "stale": 0
+      }
+    },
+    {
+      "mode": "nightmare",
+      "seed": "DELTA",
+      "seconds": 121.8,
+      "meters": 467,
+      "injuries": 5,
+      "damage": 100,
+      "kits": 0,
+      "pursuits": 1,
+      "remaining": {
+        "health": 0,
+        "meds": 2,
+        "durability": 2,
+        "flares": 1,
+        "stones": 2,
+        "cells": 1
+      },
+      "result": "Taken",
+      "navigation": {
+        "samples": 563,
+        "found": 563,
+        "occluded": 0,
+        "legs": 3,
+        "coverage": 100,
+        "direct": 146.1,
+        "estimated": 177.2,
+        "walked": 153.2,
+        "stale": 0
+      }
+    }
+  ],
+  "browserLegacyInputs": {
+    "hits": [
+      [
+        114.35,
+        100,
+        78
+      ],
+      [
+        175,
+        78,
+        56
+      ],
+      [
+        376.8667,
+        56,
+        34
+      ],
+      [
+        434.8667,
+        74,
+        52
+      ],
+      [
+        481.95,
+        92,
+        70
+      ]
+    ],
+    "elapsed": 519.8167,
+    "completed": [
+      "rotate",
+      "compress",
+      "climb",
+      "machine",
+      "flood"
+    ],
+    "signals": 3,
+    "escaped": true,
+    "health": 70,
+    "stats": {
+      "damage": 110,
+      "kits": 2,
+      "cells": 0,
+      "stones": 4,
+      "strikes": 7,
+      "repels": 7,
+      "flares": 1,
+      "lured": 1,
+      "encounters": 22,
+      "chase": 248.2833,
+      "usedLight": 36.0333
+    },
+    "end": "end",
+    "nightHits": [
+      [
+        1027.45,
+        100,
+        78,
+        0
+      ],
+      [
+        1033.25,
+        78,
+        56,
+        0
+      ]
+    ],
+    "cues": {
+      "run": 1003,
+      "terminal": 6,
+      "warning": 89,
+      "supply": 4,
+      "release": 29,
+      "joint": 106,
+      "step": 454,
+      "brake": 14,
+      "heart": 37,
+      "alert": 29,
+      "distantStep": 38,
+      "stone": 4,
+      "swing": 7,
+      "snarl": 14,
+      "parry": 3,
+      "servo": 17,
+      "seal": 8,
+      "torch": 4,
+      "flare": 1,
+      "fizz": 1,
+      "talon": 28,
+      "injury": 7,
+      "breath": 12,
+      "climb": 1,
+      "land": 1,
+      "clang": 4,
+      "battery": 1,
+      "gate": 3,
+      "heal": 2,
+      "win": 1,
+      "sunset": 1,
+      "finalCall": 3,
+      "night": 1,
+      "distantLock": 2,
+      "growl": 1,
+      "farCry": 4
+    }
+  },
+  "browserDirect": {
+    "hits": [
+      [
+        80.4667,
+        100,
+        78
+      ],
+      [
+        122.5167,
+        78,
+        56
+      ],
+      [
+        162.8333,
+        56,
+        34
+      ],
+      [
+        251.6333,
+        74,
+        52
+      ],
+      [
+        310.6,
+        92,
+        70
+      ],
+      [
+        445.35,
+        70,
+        48
+      ],
+      [
+        488.7,
+        88,
+        66
+      ],
+      [
+        501.7,
+        66,
+        44
+      ],
+      [
+        552.75,
+        84,
+        62
+      ]
+    ],
+    "elapsed": 571.2333,
+    "completed": [
+      "rotate",
+      "compress",
+      "climb",
+      "machine",
+      "flood"
+    ],
+    "signals": 3,
+    "escaped": true,
+    "health": 62,
+    "stats": {
+      "damage": 198,
+      "kits": 4,
+      "cells": 0,
+      "stones": 4,
+      "strikes": 7,
+      "repels": 7,
+      "flares": 1,
+      "lured": 1,
+      "encounters": 27,
+      "chase": 328.1167,
+      "usedLight": 48.9333
+    },
+    "finale": "escape",
+    "finaleSeconds": 12.0,
+    "end": "end",
+    "nightHits": [
+      [
+        1027.45,
+        100,
+        78,
+        0
+      ],
+      [
+        1033.25,
+        78,
+        56,
+        0
+      ]
+    ],
+    "cues": {
+      "run": 1137,
+      "warning": 92,
+      "supply": 6,
+      "release": 32,
+      "step": 471,
+      "joint": 97,
+      "brake": 17,
+      "heart": 64,
+      "alert": 33,
+      "distantStep": 81,
+      "stone": 4,
+      "swing": 7,
+      "snarl": 11,
+      "parry": 3,
+      "servo": 24,
+      "terminal": 6,
+      "seal": 10,
+      "torch": 4,
+      "flare": 1,
+      "fizz": 1,
+      "injury": 11,
+      "talon": 33,
+      "breath": 23,
+      "heal": 4,
+      "climb": 1,
+      "land": 1,
+      "clang": 4,
+      "battery": 1,
+      "farCry": 10,
+      "gate": 3,
+      "distantLock": 5,
+      "bird": 1,
+      "win": 1,
+      "sunset": 1,
+      "finalCall": 3,
+      "night": 1,
+      "growl": 1
+    }
+  }
+}
